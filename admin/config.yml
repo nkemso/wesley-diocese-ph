@@ -9,10 +9,10 @@ publish_mode:
 
 backend:
   name: github
-  repo: nkemso/wesley-diocese-site
+  repo: nkemso/wesley-diocese-ph
   branch: main
   base_url: https://YOUR-AUTH-WORKER.YOUR-SUBDOMAIN.workers.dev
-site_url: https://wesley-diocese-site.nkemofoelue.workers.dev
+site_url: https://wesley-diocese.pages.dev
 media_folder: assets/uploads
 public_folder: /assets/uploads
 locale: en
