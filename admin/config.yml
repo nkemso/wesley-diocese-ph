@@ -1,11 +1,12 @@
 # Diocese of Wesley - content manager settings (Sveltia CMS)
-# BEFORE USE: replace the three YOUR-... values below (see SETUP-GUIDE.md).
+# Repository and public site URL configured after initial deployment.
+# Add the actual Sveltia authentication Worker URL to backend.base_url before enabling CMS sign-in.
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/wesley-diocese-site
+  repo: nkemso/wesley-diocese-site
   branch: main
   base_url: https://YOUR-AUTH-WORKER.YOUR-SUBDOMAIN.workers.dev
-site_url: https://YOUR-SITE.pages.dev
+site_url: https://wesley-diocese-site.nkemofoelue.workers.dev
 media_folder: assets/uploads
 public_folder: /assets/uploads
 locale: en
