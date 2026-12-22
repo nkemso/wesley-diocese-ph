@@ -1,6 +1,12 @@
 # Diocese of Wesley - content manager settings (Sveltia CMS)
 # Repository and public site URL configured after initial deployment.
 # Add the actual Sveltia authentication Worker URL to backend.base_url before enabling CMS sign-in.
+# All content collections use the editorial workflow: drafts and submissions are not public until approved and merged.
+publish_mode:
+  type: editorial_workflow
+  direct_publish: false
+  allow_incomplete_drafts: true
+
 backend:
   name: github
   repo: nkemso/wesley-diocese-site
