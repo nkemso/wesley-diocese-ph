@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Library Centre · Diocese of Wesley, Port Harcourt</title>
+<meta name="claude:search" content="Library Centre of the Diocese of Wesley, Port Harcourt, Methodist Church Nigeria. A searchable catalogue structure for Bibles, hymn books, devotionals, theology, Methodist heritage, church history and Christian fiction, with visiting information and a form to suggest a book.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0b1d3a;--navy2:#12305c;--em:#0f7a5a;--teal:#12a3a3;--bg:#fff;--bg2:#f3f6f8;--tx:#1a2433;--mu:#5b6b7c;--ln:#dde4ea;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);color:var(--navy2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) .card h3{color:#9fd8cf}}
+:root[data-theme="dark"] h2,:root[data-theme="dark"] .card h3{color:#9fd8cf}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:64px;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.1;text-decoration:none}
+.brand img{height:46px;width:auto;background:#fff;border-radius:10px;padding:2px}
+.brand small{display:block;font:500 .62rem Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7fd6c8}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{font-size:.82rem;text-decoration:none;color:#d6e0ee;padding:7px 11px;border-radius:6px}.links a:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#0d5c5c 100%);color:#fff;padding:66px 0 52px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#7fd6c8;font-weight:600;margin-bottom:10px}
+.sec .eyebrow{color:var(--em)}
+.hero h1{font-size:clamp(2.1rem,5.5vw,3.3rem)}.hero p{color:#cfdced;max-width:640px;margin:0}
+section{padding:50px 0}.alt{background:var(--bg2)}
+.grid{display:grid;gap:20px}.g2{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:24px}
+.card h3{font-size:1.35rem;color:var(--navy2)}.card p{color:var(--mu);margin:0;font-size:.94rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--ln);border-radius:8px;background:var(--card);color:var(--tx);font:inherit;margin-top:5px}
+.row input{flex:1 1 280px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 14px;font:inherit;font-size:.84rem;cursor:pointer}
+.chips button.on{background:var(--em);border-color:var(--em);color:#fff}
+.empty{text-align:center;color:var(--mu);padding:30px 20px}
+.book{display:flex;gap:16px}
+.cov{flex:0 0 64px;aspect-ratio:3/4;border-radius:6px;background:var(--navy);color:#7fd6c8;display:flex;align-items:center;justify-content:center;font:700 1.1rem "Cormorant Garamond",Georgia,serif}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(15,122,90,.12);color:var(--em);padding:3px 10px;border-radius:99px;font-weight:600;margin-bottom:6px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;border:1.5px solid var(--em);cursor:pointer;font-family:inherit;background:var(--em);color:#fff}
+form{display:grid;gap:14px;max-width:560px}label{font-size:.85rem;font-weight:600}
+.note{font-size:.82rem;color:var(--mu)}
+footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem}footer a{text-decoration:none}
+</style>
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b1d3a"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wesley Diocese"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body data-page="library">
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/assets/logo.jpg" alt="Methodist Church Nigeria crest"><span>Diocese of Wesley, Port Harcourt<small>Methodist Church Nigeria</small></span></a>
+<div class="links"><a href="/">← Home</a><a href="#top">Library Centre</a><a href="/media/#media">Media</a><a href="/wesley-centre/">Wesley Centre</a></div>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap"><div class="eyebrow">Library Centre</div><h1>Read, study and grow</h1><p>Bibles, hymn books and Christian books for the members, ministers and leaders of the Diocese of Wesley.</p></div></div>
+
+<main>
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Catalogue</div><h2>Search the library</h2>
+<div class="row"><input id="q" type="search" placeholder="Search by title, author or subject" aria-label="Search the catalogue"></div>
+<div class="chips" id="cc"></div>
+<div class="grid g3" id="res"></div>
+<div class="card empty" id="em">The catalogue is being prepared. Titles will appear here once the library’s holdings are entered.</div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<div class="eyebrow">Collections</div><h2>What the library will hold</h2>
+<div class="grid g3" style="margin-top:20px">
+<div class="card"><h3>Bibles</h3><p>Study Bibles and translations for reading, teaching and preaching.</p></div>
+<div class="card"><h3>Hymn Books</h3><p>Methodist hymn books and collections for worship and music ministry.</p></div>
+<div class="card"><h3>Devotionals</h3><p>Daily devotional books for personal and family use.</p></div>
+<div class="card"><h3>Theology &amp; Doctrine</h3><p>Books on Christian belief and ministry.</p></div>
+<div class="card"><h3>Methodist Heritage</h3><p>Methodist history, discipline and identity. See also the Wesley Centre.</p></div>
+<div class="card"><h3>Church History</h3><p>The story of the Church in the world and in Nigeria.</p></div>
+<div class="card"><h3>Christian Fiction</h3><p>Stories that inspire faith and imagination.</p></div>
+<div class="card"><h3>Children &amp; Youth</h3><p>Books for young readers and Sunday school teachers.</p></div>
+<div class="card"><h3>Reference</h3><p>Commentaries, dictionaries and study aids.</p></div>
+</div>
+<p class="note" style="margin-top:16px">These are the planned collections. Specific books are listed only once the Diocese confirms its holdings. For the works of John and Charles Wesley, see the <a href="/wesley-centre/" style="color:var(--em);font-weight:600">Wesley Centre</a>.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="grid g2">
+<div class="card"><h3>Visit &amp; Borrow</h3><p>Location: [to be supplied]<br>Opening hours: [to be supplied]<br>Membership and borrowing rules: [to be supplied]<br>Librarian and contact: [to be supplied]</p></div>
+<div class="card"><h3>Suggest a Book</h3>
+<form id="sf" style="margin-top:12px"><label>Title and author<input required></label><label>Why would it help the Diocese? (optional)<textarea style="min-height:70px"></textarea></label><button class="btn" type="submit">Send suggestion</button><p class="note" id="sm" style="color:var(--em);font-weight:600"></p></form></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px"><b style="color:#fff">Diocese of Wesley, Port Harcourt</b> · Methodist Church Nigeria</p>
+<p style="margin:0">Wesley Cathedral of Grace, No 1 Harbour Road, Port Harcourt · <a href="/">Back to homepage</a></p>
+</div></footer>
+
+<script>
+var BOOKS=[]; /* each: {t:'Title',a:'Author',c:'Category',n:'Note'} */
+var C=['All','Bibles','Hymn Books','Devotionals','Theology & Doctrine','Methodist Heritage','Church History','Christian Fiction','Children & Youth','Reference'],cat='';
+function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+var cc=document.getElementById('cc');
+C.forEach(function(a,i){var b=document.createElement('button');b.textContent=a;if(!i)b.className='on';b.onclick=function(){[].forEach.call(cc.children,function(x){x.classList.remove('on')});b.classList.add('on');cat=i?a:'';draw()};cc.appendChild(b)});
+function draw(){var s=document.getElementById('q').value.trim().toLowerCase();
+var m=BOOKS.filter(function(b){return(!cat||b.c===cat)&&(!s||(b.t+' '+b.a).toLowerCase().indexOf(s)>-1)});
+document.getElementById('res').innerHTML=m.map(function(b){return '<div class="card book"><div class="cov">'+esc(b.t.charAt(0))+'</div><div><span class="tag">'+esc(b.c)+'</span><h3 style="font-size:1.15rem;margin:0">'+esc(b.t)+'</h3><p>'+esc(b.a)+'</p></div></div>'}).join('');
+var e=document.getElementById('em');e.style.display=m.length?'none':'block';
+e.textContent=BOOKS.length?'No titles match your search.':'The catalogue is being prepared. Titles will appear here once the library’s holdings are entered.'}
+document.getElementById('q').addEventListener('input',draw);draw();
+document.getElementById('sf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sm').textContent='Suggestions are not being received yet. Nothing has been saved or sent.'});
+</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

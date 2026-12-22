@@ -1,0 +1,172 @@
+{
+  "circuits": [
+    {
+      "name": "Wesley Cathedral Circuit",
+      "presbyter": "The Very Rev Joel Okorie PhD",
+      "congregations": [
+        {
+          "name": "Wesley Cathedral Church",
+          "type": "Cathedral",
+          "address": "No 1 Harbour Road, Port Harcourt",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Church Nigeria, Bundu",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Chapel of Nativity, Amadi-Ama",
+          "type": "Chapel",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        }
+      ]
+    },
+    {
+      "name": "Rumuolumeni Circuit",
+      "presbyter": "The Very Rev Ikosi Nteiro Allison",
+      "congregations": [
+        {
+          "name": "Methodist Church Nigeria, Rumuolumeni",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Church Nigeria, Nkpor",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Mgbudohia",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Egbelu",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Fellowship Centre, Iwofe",
+          "type": "Fellowship Centre",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        }
+      ]
+    },
+    {
+      "name": "Bonny Circuit",
+      "presbyter": "The Very Rev Friday Tallick Allen",
+      "congregations": [
+        {
+          "name": "Methodist Church Nigeria, Bonny Island",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Church Nigeria, Lighthouse",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Finima",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Fellowship Centre, Akinima",
+          "type": "Fellowship Centre",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        }
+      ]
+    },
+    {
+      "name": "Kalabari Section",
+      "presbyter": "The Very Rev Joseph Chukwuma",
+      "congregations": [
+        {
+          "name": "Methodist Church Nigeria, Abonema",
+          "type": "Church",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Buguma",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Degema",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        },
+        {
+          "name": "Methodist Preaching Station, Obonona",
+          "type": "Preaching Station",
+          "address": "",
+          "schedule": "",
+          "contact": "",
+          "class_meetings": "",
+          "activities": ""
+        }
+      ]
+    }
+  ]
+}

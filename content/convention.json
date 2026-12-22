@@ -1,0 +1,39 @@
+{
+  "venue": "",
+  "times_note": "",
+  "invitation": "",
+  "fee_note": "",
+  "programme": [
+    {
+      "day": "Day 1 – Monday 4 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 2 – Tuesday 5 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 3 – Wednesday 6 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 4 – Thursday 7 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 5 – Friday 8 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 6 – Saturday 9 January",
+      "sessions": ""
+    },
+    {
+      "day": "Day 7 – Sunday 10 January",
+      "sessions": ""
+    }
+  ],
+  "speakers": [],
+  "prayer_points": [],
+  "announcements": []
+}

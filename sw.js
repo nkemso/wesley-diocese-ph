@@ -1,0 +1,12 @@
+const V='wd-1797880075';
+const SHELL=["/", "/convention/", "/about/", "/circuits/", "/evangelism/", "/news/", "/ministries/", "/media/", "/prayer/", "/library/", "/wesley-centre/", "/give/", "/offline.html", "/manifest.webmanifest", "/assets/logo.jpg", "/assets/bishop.jpg", "/assets/site.js", "/assets/icon-192.png", "/content/books.json", "/content/circuits.json", "/content/convention.json", "/content/devotionals.json", "/content/events.json", "/content/media.json", "/content/news.json", "/content/reflections.json", "/content/site.json", "/content/verses.json"];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{
+ const r=e.request;if(r.method!=='GET')return;
+ const u=new URL(r.url);if(u.origin!==location.origin||u.pathname.startsWith('/admin'))return;
+ if(u.pathname.startsWith('/content/')){
+  e.respondWith(fetch(r).then(res=>{if(res&&res.ok){const c=res.clone();caches.open(V).then(x=>x.put(r,c))}return res}).catch(()=>caches.match(r)));return}
+ e.respondWith(caches.match(r).then(hit=>{
+  const net=fetch(r).then(res=>{if(res&&res.ok){const c=res.clone();caches.open(V).then(x=>x.put(r,c))}return res}).catch(()=>null);
+  return hit||net.then(res=>res||(r.mode==='navigate'?caches.match('/offline.html'):Response.error()))}))});

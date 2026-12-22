@@ -1,0 +1,48 @@
+{
+  "name": "Diocese of Wesley, Port Harcourt",
+  "short_name": "Wesley Diocese",
+  "description": "Methodist Church Nigeria, Diocese of Wesley, Port Harcourt: news, events, circuits, prayer and giving.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1d3a",
+  "theme_color": "#0b1d3a",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "News",
+      "url": "/news/"
+    },
+    {
+      "name": "Events",
+      "url": "/news/#events"
+    },
+    {
+      "name": "Prayer & Devotion",
+      "url": "/prayer/"
+    },
+    {
+      "name": "Give",
+      "url": "/give/"
+    }
+  ]
+}

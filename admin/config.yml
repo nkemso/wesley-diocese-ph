@@ -1,0 +1,197 @@
+# Diocese of Wesley - content manager settings (Sveltia CMS)
+# BEFORE USE: replace the three YOUR-... values below (see SETUP-GUIDE.md).
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/wesley-diocese-site
+  branch: main
+  base_url: https://YOUR-AUTH-WORKER.YOUR-SUBDOMAIN.workers.dev
+site_url: https://YOUR-SITE.pages.dev
+media_folder: assets/uploads
+public_folder: /assets/uploads
+locale: en
+collections:
+  - name: content
+    label: Website Content
+    files:
+      - name: news
+        label: News and Announcements
+        file: content/news.json
+        fields:
+          - label: Articles
+            name: articles
+            widget: list
+            label_singular: Article
+            summary: "{{fields.title}} ({{fields.date}})"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Category, name: category, widget: select, options: ["Diocesan News", "Episcopal Activities", "Circuit News", "Church News", "Evangelism and Outreach", "Youth Works", "Women’s Work", "Men’s Work", "Conferences and Conventions", "Announcements"] }
+              - { label: Author, name: author, widget: string, required: false }
+              - { label: Photo, name: image, widget: image, required: false }
+              - { label: Summary (one or two sentences), name: summary, widget: text }
+              - { label: Article text (leave a blank line between paragraphs), name: body, widget: text }
+      - name: events
+        label: Events and Conventions
+        file: content/events.json
+        fields:
+          - label: Events
+            name: events
+            widget: list
+            label_singular: Event
+            summary: "{{fields.title}} ({{fields.start_date}})"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Type, name: type, widget: select, options: ["Diocesan conventions", "Prayer meetings", "Conferences", "Seminars", "Evangelistic outreaches", "Special worship services"] }
+              - { label: Start date, name: start_date, widget: string, hint: "Format YYYY-MM-DD", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: End date (optional), name: end_date, widget: string, required: false, hint: "Format YYYY-MM-DD", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Time, name: time, widget: string, required: false }
+              - { label: Venue, name: venue, widget: string, required: false }
+              - { label: Description, name: description, widget: text, required: false }
+              - { label: Registration link, name: register_url, widget: string, required: false }
+              - { label: Details page link, name: details_url, widget: string, required: false }
+      - name: circuits
+        label: Circuits and Churches
+        file: content/circuits.json
+        fields:
+          - label: Circuits
+            name: circuits
+            widget: list
+            label_singular: Circuit
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Circuit name, name: name, widget: string }
+              - { label: Presbyter, name: presbyter, widget: string }
+              - label: Congregations
+                name: congregations
+                widget: list
+                label_singular: Congregation
+                summary: "{{fields.name}}"
+                fields:
+                  - { label: Name, name: name, widget: string }
+                  - { label: Type, name: type, widget: select, options: ["Cathedral", "Church", "Chapel", "Preaching Station", "Fellowship Centre"] }
+                  - { label: Address, name: address, widget: string, required: false }
+                  - { label: Service schedule, name: schedule, widget: string, required: false }
+                  - { label: Contact, name: contact, widget: string, required: false }
+                  - { label: Class meetings, name: class_meetings, widget: string, required: false }
+                  - { label: Ministry activities, name: activities, widget: string, required: false }
+      - name: media
+        label: Media (sermons, audio, video, photos)
+        file: content/media.json
+        fields:
+          - label: Items
+            name: items
+            widget: list
+            label_singular: Media item
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Category, name: category, widget: select, options: ["Sermons and preaching", "Audio messages", "Video messages", "Worship and music", "Special church programmes", "Photographs", "Video testimonies", "Methodist hymns and heritage"] }
+              - { label: Kind, name: kind, widget: select, options: ["YouTube video", "Audio file", "Photo", "Link"] }
+              - { label: Link (YouTube address or web link), name: url, widget: string, required: false }
+              - { label: Upload (audio or photo), name: file, widget: file, required: false }
+              - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Description, name: description, widget: text, required: false }
+      - name: devotionals
+        label: Daily Devotionals
+        file: content/devotionals.json
+        fields:
+          - label: Devotionals
+            name: items
+            widget: list
+            label_singular: Devotional
+            summary: "{{fields.date}} {{fields.title}}"
+            fields:
+              - { label: Date to show, name: date, widget: string, hint: "Format YYYY-MM-DD", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Title, name: title, widget: string }
+              - { label: Scripture reading (reference only, for example John 5:8), name: scripture, widget: string, required: false }
+              - { label: Message, name: message, widget: text }
+              - { label: Prayer points, name: prayer_points, widget: list, required: false, field: { label: Point, name: point, widget: string } }
+      - name: reflections
+        label: Daily Reflection (Methodist)
+        file: content/reflections.json
+        fields:
+          - label: Reflections
+            name: items
+            widget: list
+            label_singular: Reflection
+            summary: "{{fields.date}} {{fields.title}}"
+            fields:
+              - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Title, name: title, widget: string }
+              - { label: Scripture reference, name: scripture, widget: string, required: false }
+              - { label: Reflection text (blank line between paragraphs), name: body, widget: text }
+              - { label: Source or author (please credit), name: source, widget: string, required: false }
+      - name: verses
+        label: Verse of the Day (optional overrides)
+        file: content/verses.json
+        fields:
+          - label: Verses
+            name: items
+            widget: list
+            label_singular: Verse
+            summary: "{{fields.date}} {{fields.reference}}"
+            fields:
+              - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
+              - { label: Reference (include the Bible version, for example John 3:16 · NIV), name: reference, widget: string }
+              - { label: Verse text, name: text, widget: text }
+      - name: books
+        label: Library Catalogue
+        file: content/books.json
+        fields:
+          - label: Books
+            name: books
+            widget: list
+            label_singular: Book
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Author, name: author, widget: string, required: false }
+              - { label: Category, name: category, widget: select, options: ["Bibles", "Hymn Books", "Devotionals", "Theology & Doctrine", "Methodist Heritage", "Church History", "Christian Fiction", "Children & Youth", "Reference"] }
+              - { label: Note, name: note, widget: string, required: false }
+      - name: convention
+        label: Diocesan Convention page
+        file: content/convention.json
+        fields:
+          - { label: Venue, name: venue, widget: string, required: false }
+          - { label: Times note, name: times_note, widget: string, required: false }
+          - { label: Bishop's invitation, name: invitation, widget: text, required: false }
+          - { label: Registration fees and guidance, name: fee_note, widget: text, required: false }
+          - label: Programme (keep the seven days)
+            name: programme
+            widget: list
+            fields:
+              - { label: Day, name: day, widget: string }
+              - { label: Sessions, name: sessions, widget: text, required: false }
+          - label: Guest ministers and speakers
+            name: speakers
+            widget: list
+            required: false
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Title and church, name: title, widget: string, required: false }
+              - { label: Photo, name: photo, widget: image, required: false }
+          - { label: Prayer points, name: prayer_points, widget: list, required: false, field: { label: Point, name: point, widget: string } }
+          - label: Announcements
+            name: announcements
+            widget: list
+            required: false
+            fields:
+              - { label: Date, name: date, widget: string, required: false }
+              - { label: Announcement, name: text, widget: text }
+      - name: site
+        label: Site Settings (contacts, giving, forms)
+        file: content/site.json
+        fields:
+          - { label: Telephone, name: phone, widget: string, required: false }
+          - { label: Email, name: email, widget: string, required: false }
+          - { label: Office hours, name: hours, widget: string, required: false }
+          - { label: YouTube channel link, name: youtube, widget: string, required: false }
+          - { label: Facebook page link, name: facebook, widget: string, required: false }
+          - { label: Other social links, name: other_social, widget: string, required: false }
+          - { label: Live stream link (YouTube), name: live_stream_url, widget: string, required: false }
+          - { label: Bank name (verified), name: bank_name, widget: string, required: false }
+          - { label: Account name (verified), name: account_name, widget: string, required: false }
+          - { label: Account number (verified), name: account_number, widget: string, required: false }
+          - { label: Paystack payment page link, name: paystack_url, widget: string, required: false }
+          - { label: Web3Forms key for contact, registration and volunteer forms, name: forms_key, widget: string, required: false }
+          - { label: Web3Forms key for prayer requests (separate private inbox), name: prayer_key, widget: string, required: false }

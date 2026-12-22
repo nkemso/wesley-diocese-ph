@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>News &amp; Events · Diocese of Wesley, Port Harcourt</title>
+<meta name="claude:search" content="News and events pages for the Diocese of Wesley, Port Harcourt, Methodist Church Nigeria. News by category with an article layout and sharing buttons, plus an events calendar featuring the 2027 Wesley Diocesan Convention, 4 to 10 January 2027. Midnight blue and emerald design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0b1d3a;--navy2:#12305c;--em:#0f7a5a;--teal:#12a3a3;--bg:#fff;--bg2:#f3f6f8;--tx:#1a2433;--mu:#5b6b7c;--ln:#dde4ea;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);color:var(--navy2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) .ev h3{color:#9fd8cf}}
+:root[data-theme="dark"] h2,:root[data-theme="dark"] .ev h3{color:#9fd8cf}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:64px;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.1;text-decoration:none}
+.brand img{height:46px;width:auto;background:#fff;border-radius:10px;padding:2px}
+.brand small{display:block;font:500 .62rem Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7fd6c8}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{font-size:.82rem;text-decoration:none;color:#d6e0ee;padding:7px 11px;border-radius:6px}.links a:hover,.links a.on{background:rgba(255,255,255,.14);color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#0d5c5c 100%);color:#fff;padding:68px 0 54px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#7fd6c8;font-weight:600;margin-bottom:10px}
+.hero h1{font-size:clamp(2.1rem,5.5vw,3.4rem)}.hero p{color:#cfdced;max-width:620px;margin:0}
+.view{display:none;padding:34px 0 56px}.view.on{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 14px;font:inherit;font-size:.84rem;cursor:pointer}
+.chips button.on{background:var(--em);border-color:var(--em);color:#fff}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:24px}
+.empty{text-align:center;color:var(--mu);padding:34px 20px}
+.ev{display:grid;grid-template-columns:96px 1fr;gap:22px;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:22px;margin-bottom:16px}
+@media (max-width:560px){.ev{grid-template-columns:1fr}}
+.date{background:var(--navy);color:#fff;border-radius:12px;text-align:center;padding:12px 6px;align-self:start}
+.date b{display:block;font:700 2.1rem "Cormorant Garamond",Georgia,serif;line-height:1}.date span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7fd6c8}
+.ev h3{font-size:1.6rem;color:var(--navy2)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:.88rem;color:var(--mu);margin:6px 0 10px}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(15,122,90,.12);color:var(--em);padding:3px 10px;border-radius:99px;font-weight:600;margin-bottom:8px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;font-size:.88rem;text-decoration:none;border:1.5px solid var(--em);cursor:pointer;font-family:inherit}
+.btn.p{background:var(--em);color:#fff}.btn.s{color:var(--em);margin-left:8px}
+.note{font-size:.82rem;color:var(--mu)}
+.art{margin-top:30px;border-top:1px solid var(--ln);padding-top:26px}
+.art .ph{border:2px dashed var(--ln);border-radius:12px;aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:.85rem;margin:14px 0;background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(18,163,163,.05) 12px 24px)}
+.share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-size:.85rem}
+.share a,.share button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:8px;padding:7px 13px;font:inherit;font-size:.82rem;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--em);color:var(--em)}
+footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem}footer a{text-decoration:none}
+</style>
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b1d3a"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wesley Diocese"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body data-page="news">
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/assets/logo.jpg" alt="Methodist Church Nigeria crest"><span>Diocese of Wesley, Port Harcourt<small>Methodist Church Nigeria</small></span></a>
+<div class="links"><a href="/">← Home</a><a href="#news" id="ln">News</a><a href="#events" id="le">Events</a><a href="/convention/">Convention</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap"><div class="eyebrow" id="eb">News &amp; Events</div><h1 id="h1">News and Announcements</h1><p id="hp">Stay informed about the life, activities and calendar of the Diocese.</p></div></div>
+
+<main class="wrap">
+<div class="view on" id="v-news"><div class="chips" id="nc"></div><div id="nl"></div><div class="card empty" id="ne">No articles have been published yet. News from the Diocese will appear here, newest first.</div></div>
+<div class="view" id="v-article"><a href="#news" style="display:inline-block;margin-bottom:16px;color:var(--em);font-weight:600;text-decoration:none">← All news</a><div id="ar"></div></div>
+<div class="view" id="v-events"><div class="chips" id="ec"></div><div id="el"></div><div class="card empty" id="ee" style="display:none">No events have been listed yet.</div><p class="note">More events will appear here as they are confirmed.</p></div>
+</main>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px"><b style="color:#fff">Diocese of Wesley, Port Harcourt</b> · Methodist Church Nigeria</p>
+<p style="margin:0">Wesley Cathedral of Grace, No 1 Harbour Road, Port Harcourt · <a href="/">Back to homepage</a></p>
+</div></footer>
+
+<script>
+var NC=['All','Diocesan News','Episcopal Activities','Circuit News','Church News','Evangelism and Outreach','Youth Works','Women’s Work','Men’s Work','Conferences and Conventions','Announcements'];
+var ET=['All','Diocesan conventions','Prayer meetings','Conferences','Seminars','Evangelistic outreaches','Special worship services'];
+var A=[],E=[],ncat='',etype='';
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+function safe(u){u=String(u||'').trim();return /^(https?:\/\/|\/)/i.test(u)?u:''}
+function fmt(d){var x=new Date(d+'T00:00:00');return isNaN(x)?esc(d):x.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}
+function sl(a){return (a.date+'-'+a.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
+function chips(id,arr,fn){var el=$(id);arr.forEach(function(a,i){var b=document.createElement('button');b.textContent=a;if(!i)b.className='on';b.onclick=function(){[].forEach.call(el.children,function(x){x.classList.remove('on')});b.classList.add('on');fn(i?a:'')};el.appendChild(b)})}
+chips('nc',NC,function(v){ncat=v;drawN()});chips('ec',ET,function(v){etype=v;drawE()});
+function drawN(){var l=A.filter(function(a){return !ncat||a.category===ncat});
+$('nl').innerHTML=l.map(function(a){return '<a class="card" style="display:block;text-decoration:none;margin-bottom:16px" href="#a-'+sl(a)+'"><span class="tag">'+esc(a.category||'News')+'</span><h3 style="font-size:1.5rem;color:var(--navy2)">'+esc(a.title)+'</h3><p class="note">'+fmt(a.date)+(a.author?' · '+esc(a.author):'')+'</p><p style="color:var(--mu);margin:6px 0 0">'+esc(a.summary||'')+'</p></a>'}).join('');
+$('ne').style.display=l.length?'none':'block';$('ne').textContent=A.length?'No articles in this category yet.':'No articles have been published yet. News from the Diocese will appear here, newest first.'}
+function showA(s){var a=A.filter(function(x){return sl(x)===s})[0];if(!a)return false;
+var u=encodeURIComponent(location.href),tx=encodeURIComponent(a.title);
+$('ar').innerHTML='<span class="tag">'+esc(a.category||'News')+'</span><h2>'+esc(a.title)+'</h2><p class="note">'+fmt(a.date)+(a.author?' · '+esc(a.author):'')+'</p>'+(safe(a.image)?'<img src="'+esc(safe(a.image))+'" alt="" style="width:100%;border-radius:12px;margin:14px 0">':'')+String(a.body||a.summary||'').split(/\n\s*\n/).map(function(p){return '<p style="color:var(--mu)">'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('')+'<div class="share"><span>Share:</span><a target="_blank" rel="noopener" href="https://wa.me/?text='+tx+'%20'+u+'">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+u+'">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+tx+'&url='+u+'">X</a><button id="s-cp" type="button">Copy link</button></div>';
+$('s-cp').onclick=function(){var b=this;try{navigator.clipboard.writeText(location.href).then(function(){b.textContent='Link copied'})}catch(e){b.textContent='Copy not available'}};
+document.title=a.title+' · Diocese of Wesley, Port Harcourt';return true}
+function drawE(){var t=new Date().toISOString().slice(0,10);
+var l=E.filter(function(e){return !etype||e.type===etype}).sort(function(a,b){return a.start_date<b.start_date?-1:1});
+function end(e){return e.end_date||e.start_date}
+var up=l.filter(function(e){return end(e)>=t}),pa=l.filter(function(e){return end(e)<t}).reverse();
+function card(e){var d=new Date(e.start_date+'T00:00:00');if(isNaN(d))return '';var when=e.end_date&&e.end_date!==e.start_date?fmt(e.start_date)+' – '+fmt(e.end_date):fmt(e.start_date);
+return '<div class="ev"><div class="date"><b>'+d.getDate()+'</b><span>'+d.toLocaleDateString('en-GB',{month:'short',year:'numeric'})+'</span></div><div><span class="tag">'+esc(e.type)+'</span><h3>'+esc(e.title)+'</h3><div class="meta"><span>'+when+'</span>'+(e.time?'<span>'+esc(e.time)+'</span>':'')+(e.venue?'<span>'+esc(e.venue)+'</span>':'')+'</div><p style="margin:0 0 14px;color:var(--mu)">'+esc(e.description||'')+'</p>'+(safe(e.register_url)?'<a class="btn p" href="'+esc(safe(e.register_url))+'">Register</a>':'')+(safe(e.details_url)?'<a class="btn s" href="'+esc(safe(e.details_url))+'">Event details</a>':'')+'</div></div>'}
+$('el').innerHTML=up.map(card).join('')+(pa.length?'<h3 style="margin:26px 0 12px">Past events</h3>'+pa.map(card).join(''):'');
+$('ee').style.display=l.length?'none':'block'}
+function route(){var h=location.hash.slice(1),v='news';
+if(h==='events')v='events';else if(h.indexOf('a-')===0&&showA(h.slice(2)))v='article';
+$('v-news').classList.toggle('on',v==='news');$('v-article').classList.toggle('on',v==='article');$('v-events').classList.toggle('on',v==='events');
+$('ln').classList.toggle('on',v!=='events');$('le').classList.toggle('on',v==='events');
+$('h1').textContent=v==='events'?'Events and Conventions':'News and Announcements';
+$('hp').textContent=v==='events'?'Conventions, prayer meetings, conferences, seminars, outreaches and special services across the Diocese.':'Stay informed about the life, activities and calendar of the Diocese.';
+if(v!=='article')document.title='News & Events · Diocese of Wesley, Port Harcourt';window.scrollTo(0,0)}
+function ld(p){return fetch(p,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
+Promise.all([ld('/content/news.json'),ld('/content/events.json')]).then(function(r){
+A=((r[0]&&r[0].articles)||[]).slice().sort(function(a,b){return a.date<b.date?1:-1});E=(r[1]&&r[1].events)||[];drawN();drawE();route()});
+addEventListener('hashchange',route);route();
+</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Circuits &amp; Churches · Diocese of Wesley, Port Harcourt</title>
+<meta name="claude:search" content="Searchable directory of circuits, churches, preaching stations and fellowship centres in the Diocese of Wesley, Port Harcourt, Methodist Church Nigeria. Lists four circuits with their congregations and lets visitors search and filter by circuit and type. Midnight blue and emerald design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0b1d3a;--navy2:#12305c;--em:#0f7a5a;--teal:#12a3a3;--bg:#fff;--bg2:#f3f6f8;--tx:#1a2433;--mu:#5b6b7c;--ln:#dde4ea;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;margin:0 0 .4em}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:64px;padding-top:6px;padding-bottom:6px}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.1;text-decoration:none}
+.brand small{display:block;font:500 .62rem Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7fd6c8}
+.links a{font-size:.82rem;text-decoration:none;color:#d6e0ee;padding:7px 11px;border-radius:6px}.links a:hover{background:rgba(255,255,255,.14)}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#0d5c5c 100%);color:#fff;padding:70px 0 56px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#7fd6c8;font-weight:600;margin-bottom:10px}
+.hero h1{font-size:clamp(2.1rem,5.5vw,3.4rem)}
+.hero p{color:#cfdced;max-width:640px;margin:0}
+.chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:22px}
+.chain span{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:5px 13px;font-size:.78rem}
+.chain i{color:#7fd6c8;font-style:normal}
+.tools{padding:26px 0 8px;position:sticky;top:calc(64px + env(safe-area-inset-top,0px));background:var(--bg);z-index:40;border-bottom:1px solid var(--ln)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+input[type=search],select{padding:12px 14px;border:1px solid var(--ln);border-radius:8px;background:var(--card);color:var(--tx);font:inherit}
+input[type=search]{flex:1 1 260px}
+select{flex:0 1 240px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:12px}
+.chips button{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 14px;font:inherit;font-size:.84rem;cursor:pointer}
+.chips button.on{background:var(--em);border-color:var(--em);color:#fff}
+.count{font-size:.85rem;color:var(--mu);margin:18px 0 6px}
+.circ{margin:26px 0 0}
+.ch{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px;border-bottom:2px solid var(--em);padding-bottom:8px;margin-bottom:10px}
+.ch h2{font-size:1.9rem;color:var(--navy2);margin:0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ch h2{color:#9fd8cf}}
+:root[data-theme="dark"] .ch h2{color:#9fd8cf}
+.sup{font-size:.85rem;color:var(--mu)}
+details{background:var(--card);border:1px solid var(--ln);border-radius:12px;margin:10px 0}
+summary{cursor:pointer;padding:15px 18px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal);font-size:1.3rem;margin-left:auto}
+details[open] summary::after{content:"–"}
+.b{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(15,122,90,.12);color:var(--em);padding:3px 10px;border-radius:99px}
+.b.s{background:rgba(18,163,163,.14);color:#0b7f7f}.b.f{background:rgba(18,48,92,.12);color:var(--navy2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .b.f{color:#9fc3f0}:root:not([data-theme="light"]) .b.s{color:#7fd6d6}}
+:root[data-theme="dark"] .b.f{color:#9fc3f0}:root[data-theme="dark"] .b.s{color:#7fd6d6}
+.body{padding:2px 18px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;color:var(--mu);font-size:.9rem}
+.body b{display:block;color:var(--tx);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+.ph{grid-column:1/-1;border:2px dashed var(--ln);border-radius:10px;padding:18px;text-align:center;background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(18,163,163,.05) 12px 24px)}
+.empty{display:none;padding:36px 0;color:var(--mu);text-align:center}
+.note{font-size:.82rem;color:var(--mu);padding:26px 0 40px}
+footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem}footer a{text-decoration:none}
+</style>
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b1d3a"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wesley Diocese"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body data-page="circuits">
+<header><div class="wrap bar">
+<a class="brand" style="display:flex;align-items:center;gap:12px" href="/"><img src="/assets/logo.jpg" alt="Methodist Church Nigeria crest" style="height:46px;width:auto;background:#fff;border-radius:10px;padding:2px"><span>Diocese of Wesley, Port Harcourt<small>Methodist Church Nigeria</small></span></a>
+<div class="links"><a href="/">← Home</a><a href="/about/#about">About Us</a><a href="/convention/">Convention</a><a href="/news/#news">News &amp; Events</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Circuits &amp; Churches</div>
+<h1>Find a Methodist congregation</h1>
+<p>Circuits and congregations across Port Harcourt, Bonny and the Kalabari area, with room to grow as the Diocese grows.</p>
+<div class="chain"><span>Conference</span><i>→</i><span>Archdiocese</span><i>→</i><span>Diocese</span><i>→</i><span>Circuit</span><i>→</i><span>Local Church</span><i>→</i><span>Preaching Station</span><i>→</i><span>Class Meetings</span></div>
+</div></div>
+
+<div class="tools"><div class="wrap">
+<div class="row"><input type="search" id="q" placeholder="Search by church, place or circuit" aria-label="Search directory"><select id="c" aria-label="Filter by circuit"><option value="">All circuits</option></select></div>
+<div class="chips" id="chips"><button class="on" data-t="">All</button><button data-t="church">Churches &amp; Chapels</button><button data-t="station">Preaching Stations</button><button data-t="fellowship">Fellowship Centres</button></div>
+</div></div>
+
+<main class="wrap">
+<div class="count" id="n" aria-live="polite"></div>
+<div id="list"></div>
+<div class="empty" id="e">No congregation matches your search. Try another name or clear the filters.</div>
+<p class="note">Addresses (other than the Cathedral’s), service schedules, contact details, photographs and class meetings are shown as placeholders until the Diocese supplies verified information. Each congregation has its own profile that can be completed and expanded.</p>
+</main>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px"><b style="color:#fff">Diocese of Wesley, Port Harcourt</b> · Methodist Church Nigeria</p>
+<p style="margin:0">Wesley Cathedral of Grace, No 1 Harbour Road, Port Harcourt · <a href="/">Back to homepage</a></p>
+</div></footer>
+
+<script>
+var D=[
+{n:'Wesley Cathedral Circuit',s:'The Very Rev Joel Okorie PhD',p:[['Wesley Cathedral Church','church','Cathedral','No 1 Harbour Road, Port Harcourt'],['Methodist Church Nigeria, Bundu','church','Church'],['Methodist Chapel of Nativity, Amadi-Ama','church','Chapel']]},
+{n:'Rumuolumeni Circuit',s:'The Very Rev Ikosi Nteiro Allison',p:[['Methodist Church Nigeria, Rumuolumeni','church','Church'],['Methodist Church Nigeria, Nkpor','church','Church'],['Methodist Preaching Station, Mgbudohia','station','Preaching Station'],['Methodist Preaching Station, Egbelu','station','Preaching Station'],['Methodist Fellowship Centre, Iwofe','fellowship','Fellowship Centre']]},
+{n:'Bonny Circuit',s:'The Very Rev Friday Tallick Allen',p:[['Methodist Church Nigeria, Bonny Island','church','Church'],['Methodist Church Nigeria, Lighthouse','church','Church'],['Methodist Preaching Station, Finima','station','Preaching Station'],['Methodist Fellowship Centre, Akinima','fellowship','Fellowship Centre']]},
+{n:'Kalabari Section',s:'The Very Rev Joseph Chukwuma',p:[['Methodist Church Nigeria, Abonema','church','Church'],['Methodist Preaching Station, Buguma','station','Preaching Station'],['Methodist Preaching Station, Degema','station','Preaching Station'],['Methodist Preaching Station, Obonona','station','Preaching Station']]}
+];
+var T='';var q=document.getElementById('q'),c=document.getElementById('c'),L=document.getElementById('list');
+D.forEach(function(x){var o=document.createElement('option');o.value=x.n;o.textContent=x.n;c.appendChild(o)});
+function esc(s){return s.replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+function draw(){
+var s=q.value.trim().toLowerCase(),cf=c.value,h='',tot=0;
+D.forEach(function(x){
+if(cf&&x.n!==cf)return;
+var m=x.p.filter(function(p){return(!T||p[1]===T)&&(!s||(p[0]+' '+x.n+' '+p[2]).toLowerCase().indexOf(s)>-1)});
+if(!m.length)return;tot+=m.length;
+h+='<div class="circ"><div class="ch"><h2>'+esc(x.n)+'</h2><span class="sup">Presbyter: '+esc(x.s)+'</span></div>';
+m.forEach(function(p){var k=p[1]==='station'?' s':p[1]==='fellowship'?' f':'';
+h+='<details><summary><span>'+esc(p[0])+'</span><span class="b'+k+'">'+esc(p[2])+'</span></summary><div class="body"><div><b>Circuit</b>'+esc(x.n)+'</div><div><b>Address</b>'+esc(p[3]||'[to be supplied]')+'</div><div><b>Service schedule</b>'+esc(p[4]||'[to be supplied]')+'</div><div><b>Contact</b>'+esc(p[5]||'[to be supplied]')+'</div><div><b>Class meetings</b>'+esc(p[6]||'[to be supplied]')+'</div><div><b>Ministry activities</b>'+esc(p[7]||'[to be supplied]')+'</div><div class="ph">[Photographs: to be supplied]</div></div></details>'});
+h+='</div>'});
+L.innerHTML=h;
+document.getElementById('e').style.display=tot?'none':'block';
+document.getElementById('n').textContent=tot+(tot===1?' congregation':' congregations')+' shown';
+}
+q.addEventListener('input',draw);c.addEventListener('change',draw);
+document.getElementById('chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+[].forEach.call(this.children,function(x){x.classList.remove('on')});b.classList.add('on');T=b.getAttribute('data-t');draw()});
+draw();
+</script>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

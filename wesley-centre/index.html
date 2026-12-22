@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Wesley Centre · Diocese of Wesley, Port Harcourt</title>
+<meta name="claude:search" content="The Wesley Centre, a study centre of the Diocese of Wesley, Port Harcourt, Methodist Church Nigeria. A guide to the life and works of John and Charles Wesley, Methodist doctrine, a timeline, suggested reading pathways for members, hymn lovers and class leaders, and a placeholder for the John Wesley Library.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0b1d3a;--navy2:#12305c;--em:#0f7a5a;--teal:#12a3a3;--bg:#fff;--bg2:#f3f6f8;--tx:#1a2433;--mu:#5b6b7c;--ln:#dde4ea;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#0e1b30;--tx:#e8eef5;--mu:#9fb0c2;--ln:#1f3050;--card:#12233d}
+html{scroll-behavior:smooth;scroll-padding-top:calc(130px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:60}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(1.8rem,4vw,2.4rem);color:var(--navy2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) .card h3,:root:not([data-theme="light"]) .tl b{color:#9fd8cf}}
+:root[data-theme="dark"] h2,:root[data-theme="dark"] .card h3,:root[data-theme="dark"] .tl b{color:#9fd8cf}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:64px;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:1.3rem;line-height:1.1;text-decoration:none}
+.brand img{height:46px;width:auto;background:#fff;border-radius:10px;padding:2px}
+.brand small{display:block;font:500 .62rem Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7fd6c8}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{font-size:.82rem;text-decoration:none;color:#d6e0ee;padding:7px 11px;border-radius:6px}.links a:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 55%,#0d5c5c 100%);color:#fff;padding:78px 0 60px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:#7fd6c8;font-weight:600;margin-bottom:10px}
+.sec .eyebrow{color:var(--em)}
+.hero h1{font-size:clamp(2.3rem,6vw,3.8rem)}.hero p{color:#cfdced;max-width:660px;margin:0 0 22px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:.9rem;text-decoration:none;border:1.5px solid var(--em);background:var(--em);color:#fff;margin:0 8px 8px 0}
+.btn.o{background:none;border-color:rgba(255,255,255,.55)}
+section{padding:54px 0}.alt{background:var(--bg2)}
+.lead{color:var(--mu);max-width:700px}
+.grid{display:grid;gap:20px}.g2{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:24px}
+.card h3{font-size:1.35rem;color:var(--navy2)}.card p{color:var(--mu);margin:0;font-size:.94rem}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--mu);font-size:.93rem}.card li{margin:4px 0}
+.tag{display:inline-block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(15,122,90,.12);color:var(--em);padding:3px 10px;border-radius:99px;font-weight:600;margin-bottom:8px}
+.work{display:grid;grid-template-columns:150px 1fr;gap:6px 20px;padding:16px 0;border-top:1px solid var(--ln)}
+.work:last-of-type{border-bottom:1px solid var(--ln)}
+.work b{font:700 1.15rem "Cormorant Garamond",Georgia,serif;color:var(--em)}
+.work div{color:var(--mu);font-size:.95rem}.work strong{color:var(--tx);display:block;font-weight:600}
+@media (max-width:600px){.work{grid-template-columns:1fr}}
+.tl{border-left:2px solid var(--teal);margin-left:6px;padding-left:22px}
+.tl div{position:relative;padding:0 0 20px}
+.tl div::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--em);border:2px solid var(--bg)}
+.tl b{font:700 1.2rem "Cormorant Garamond",Georgia,serif;color:var(--navy2)}
+.tl span{display:block;color:var(--mu);font-size:.95rem}
+.quest{margin-top:14px;padding-top:12px;border-top:1px dashed var(--ln);font-size:.88rem;color:var(--mu)}
+.quest b{color:var(--tx)}
+.ph{border:2px dashed var(--ln);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mu);font-size:.85rem;padding:20px;background:repeating-linear-gradient(45deg,transparent 0 12px,rgba(18,163,163,.05) 12px 24px)}
+.note{font-size:.82rem;color:var(--mu)}
+footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem}footer a{text-decoration:none}
+</style>
+<link rel="icon" href="/assets/logo.jpg">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b1d3a"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wesley Diocese"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body data-page="centre">
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/assets/logo.jpg" alt="Methodist Church Nigeria crest"><span>Diocese of Wesley, Port Harcourt<small>Methodist Church Nigeria</small></span></a>
+<div class="links"><a href="/">← Home</a><a href="#works">Works</a><a href="#doctrine">Doctrine</a><a href="#pathways">Study Pathways</a><a href="#timeline">Timeline</a><a href="/library/">Library Centre</a></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div class="eyebrow">The Wesley Centre</div>
+<h1>Know the Wesleys. Know your heritage.</h1>
+<p>A study centre for the life, teaching and hymns of John and Charles Wesley, and for the Methodist way of following Christ that grew from them.</p>
+<a class="btn" href="#pathways">Start a study pathway</a><a class="btn o" href="#works">Explore the works</a>
+</div></div>
+
+<main>
+<section class="sec"><div class="wrap">
+<div class="eyebrow">Why Study the Wesleys</div><h2>The roots of the Diocese of Wesley</h2>
+<p class="lead">John Wesley (1703–1791) and his brother Charles (1707–1788) led the eighteenth-century revival from which Methodism grew. Their preaching, their small groups for mutual accountability and Charles’s hymns shaped a movement centred on holiness of heart and life, and on bringing the Gospel to ordinary people. Methodist Church Nigeria, whose crest marks its beginning in 1842, belongs to that family.</p>
+</div></section>
+
+<section class="sec alt" id="works"><div class="wrap">
+<div class="eyebrow">The Works</div><h2>A guide to the Wesleys’ writings</h2>
+<p class="lead" style="margin-bottom:18px">The writings of John and Charles Wesley are centuries old and widely available. This guide describes what each work is and why it matters.</p>
+<div class="work"><b>Sermons</b><div><strong>The Standard Sermons</strong>Wesley’s sermons on salvation, faith, the new birth, holiness and the Christian life, long treated as a foundation of Methodist teaching.</div></div>
+<div class="work"><b>Journal</b><div><strong>The Journal of John Wesley</strong>His account of his travels, preaching and the growth of the societies, including his own spiritual journey.</div></div>
+<div class="work"><b>1755</b><div><strong>Explanatory Notes Upon the New Testament</strong>His notes on the New Testament, also valued as a doctrinal standard for Methodist preachers.</div></div>
+<div class="work"><b>1766</b><div><strong>A Plain Account of Christian Perfection</strong>His own account of the teaching on holiness and perfect love, and how his thinking developed.</div></div>
+<div class="work"><b>1743</b><div><strong>The General Rules of the United Societies</strong>Simple rules for those in the societies: do no harm, do good, and attend upon the ordinances of God.</div></div>
+<div class="work"><b>1742</b><div><strong>The Character of a Methodist</strong>A short, warm description of what a Methodist is meant to be: one who loves God with all the heart.</div></div>
+<div class="work"><b>1780</b><div><strong>A Collection of Hymns for the Use of the People Called Methodists</strong>The hymn book largely made up of Charles Wesley’s hymns, arranged to follow the Christian life from invitation to holiness.</div></div>
+<div class="work"><b>Hymns</b><div><strong>Charles Wesley’s hymns and poetry</strong>Thousands of hymns that carried Methodist teaching in song. Many are still sung in Methodist worship today.</div></div>
+</div></section>
+
+<section class="sec" id="doctrine"><div class="wrap">
+<div class="eyebrow">Wesleyan Teaching</div><h2>Five themes to know</h2>
+<div class="grid g3" style="margin-top:20px">
+<div class="card"><h3>Grace for everyone</h3><p>God’s grace goes before us and invites every person, not only a few, to turn to Christ.</p></div>
+<div class="card"><h3>Justification and new birth</h3><p>We are forgiven and accepted by God through faith in Christ, and born into new life by the Spirit.</p></div>
+<div class="card"><h3>Assurance</h3><p>God’s Spirit can give believers a confident inward witness that they are God’s children.</p></div>
+<div class="card"><h3>Holiness of heart and life</h3><p>Salvation is not only forgiveness. God works in us to love God and neighbour more and more fully.</p></div>
+<div class="card"><h3>Faith that serves</h3><p>Faith shows itself in works of mercy and piety: caring for the poor and keeping the means of grace.</p></div>
+</div></div></section>
+
+<section class="sec alt" id="pathways"><div class="wrap">
+<div class="eyebrow">Study Pathways</div><h2>Where to begin</h2>
+<p class="lead" style="margin-bottom:20px">Four self-guided pathways for individuals, classes and study groups. Each suggests readings from the Wesleys and questions for discussion.</p>
+<div class="grid g2">
+<div class="card"><span class="tag">Pathway 1</span><h3>Meet the Wesleys</h3><ul><li>The timeline on this page</li><li>Selected entries from John Wesley’s Journal</li></ul><div class="quest"><b>Reflect:</b> What first drew people to the early Methodists, and what draws people to the Church today?</div></div>
+<div class="card"><span class="tag">Pathway 2</span><h3>What Methodists Believe</h3><ul><li>Sermons “Salvation by Faith” and “The New Birth”</li><li>“The Character of a Methodist”</li></ul><div class="quest"><b>Reflect:</b> Which of the five themes above do you most need to hear afresh, and why?</div></div>
+<div class="card"><span class="tag">Pathway 3</span><h3>Singing the Faith</h3><ul><li>The 1780 Collection of Hymns</li><li>A hymn of Charles Wesley studied line by line</li></ul><div class="quest"><b>Reflect:</b> What does this hymn teach about God that a sermon might not?</div></div>
+<div class="card"><span class="tag">Pathway 4</span><h3>For Class Leaders and Ministers</h3><ul><li>The General Rules of the United Societies</li><li>A Plain Account of Christian Perfection</li></ul><div class="quest"><b>Reflect:</b> How can our class meetings help members watch over one another in love today?</div></div>
+</div>
+<p class="note" style="margin-top:16px">Study guides, group registration and printable materials: [to be supplied by the Diocese].</p>
+</div></section>
+
+<section class="sec" id="timeline"><div class="wrap">
+<div class="eyebrow">Timeline</div><h2>From Epworth to Port Harcourt</h2>
+<div class="tl" style="margin-top:20px">
+<div><b>1703</b><span>John Wesley is born at Epworth, England.</span></div>
+<div><b>1707</b><span>Charles Wesley is born.</span></div>
+<div><b>1729</b><span>Disciplined study and prayer groups form around the Wesleys at Oxford, nicknamed “Methodists”.</span></div>
+<div><b>1738</b><span>On 24 May, John Wesley’s heart is “strangely warmed” at a meeting in Aldersgate Street, London.</span></div>
+<div><b>1739</b><span>The Wesleys begin preaching in the open air.</span></div>
+<div><b>1744</b><span>The first annual Methodist Conference meets.</span></div>
+<div><b>1780</b><span>The Collection of Hymns for the People Called Methodists is published.</span></div>
+<div><b>1788 and 1791</b><span>Charles Wesley dies in 1788 and John Wesley in 1791.</span></div>
+<div><b>1842</b><span>The year from which Methodist Church Nigeria dates its beginning, as shown on its crest.</span></div>
+<div><b>11 January 2026</b><span>The Diocese of Wesley, Port Harcourt, is inaugurated.</span></div>
+</div></div></section>
+
+<section class="sec alt" id="library"><div class="wrap">
+<div class="eyebrow">The John Wesley Library</div><h2>A collection for serious study</h2>
+<div class="grid g2" style="margin-top:20px">
+<div class="card"><h3>The collection</h3><p>The Diocese’s planned John Wesley Library will gather the works of John and Charles Wesley, biographies, Methodist history and hymnody. Holdings, location and opening hours: [to be supplied by the Diocese].</p></div>
+<div class="card"><h3>General books</h3><p>For Bibles, hymn books and other Christian books, visit the <a href="/library/" style="color:var(--em);font-weight:600">Library Centre</a>.</p></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>Free online resources</h3><p>These independent websites, not run by the Diocese, host the Wesleys’ works to read online: <a target="_blank" rel="noopener" href="https://wesley.nnu.edu" style="color:var(--em);font-weight:600">Wesley Center Online</a> and <a target="_blank" rel="noopener" href="https://www.ccel.org" style="color:var(--em);font-weight:600">Christian Classics Ethereal Library</a>.</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px"><b style="color:#fff">Diocese of Wesley, Port Harcourt</b> · Methodist Church Nigeria</p>
+<p style="margin:0">Wesley Cathedral of Grace, No 1 Harbour Road, Port Harcourt · <a href="/">Back to homepage</a></p>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
