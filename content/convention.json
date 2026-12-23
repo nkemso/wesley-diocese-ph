@@ -6,34 +6,70 @@
   "programme": [
     {
       "day": "Day 1 – Monday 4 January",
-      "sessions": ""
+      "sessions": "Ministers’ Conference\n8–9am Ministers’ arrival\n9–10am Opening Devotion and Eucharistic Service\n10–11.30am Talk I: Accountability / Record Keeping by Ministers\n11.30am–1pm Talk II: The Authority of the Methodist Minister\n1–2.30pm Break / lunch\n2.30–4.30pm Ministers’ Prayer Time (Minister / Lay-Preacher’s Prayer)\n4.30pm Episcopal Blessings and Benediction\n6–7pm Dinner"
     },
     {
       "day": "Day 2 – Tuesday 5 January",
-      "sessions": ""
+      "sessions": "Ministers’ Conference\n5–7am Wake-up, personal devotion and cleanup\n7–8am Morning Charge\n8–9am Breakfast\n9–10.30am Talk III: Ministers’ Cordiality with Stewards / Members\n10.30–11am Personal Engagement with God\n11am–1pm Workshop I: A Tool for Achieving the Vision / Mission of M.C.N.\n1–2.30pm Break / lunch\n2.30–4.30pm Ministers’ Prayer Time (Ministers and Women)\n4.30pm Episcopal Blessings and Benediction\n6–7pm Dinner"
     },
     {
       "day": "Day 3 – Wednesday 6 January",
-      "sessions": ""
+      "sessions": "Ministers’ Conference\n5–7am Wake-up, personal devotion and cleanup\n7–8am Morning Charge\n8–9am Breakfast\n9–10.30am Talk IV: The Minister as a Wounded Healer\n10.30–11am Two-by-Two\n11am–1pm Workshop II: A Tool for Achieving the Vision / Mission of M.C.N.\n1–2.30pm Break / lunch\n2.30–4.30pm Ministers’ Prayer Time (Ministers / Men, Young Men and Youth)\n4.30–6pm Anointing Service / Opening of Convention Ground\n6–7pm Dinner"
     },
     {
       "day": "Day 4 – Thursday 7 January",
-      "sessions": ""
+      "sessions": "General Conference\n5–7am Wake-up, personal devotion and cleanup\n7–8am Morning Charge\n8–9am Breakfast\n9–10.30am Prayer IV\n10.30am–12noon Preparations\n12noon–2pm Lunch\n2–5pm Arrival and registration\n5–7pm Evangelistic Night\n7–8pm Dinner\n8–10pm Rest and lights out"
     },
     {
       "day": "Day 5 – Friday 8 January",
-      "sessions": ""
+      "sessions": "General Conference\n5–7am Wake-up, personal devotion and cleanup\n7–8am Morning Charge\n9–10.30am Exposition I: Your Season of Divine Visitation Has Come (John 5:8) – Bro. Victor Odiba\n10.30am–12noon Seminar I: Marriage Seminar for the Married and for Singles – Very Rev. & Mrs. Obioma Iroabueke\n12noon–2pm Lunch\n2–3.30pm Seminar II: Leadership – Repositioning Church Leaders for Greater Kingdom Impact – Sir Arc. Chukwuma Okereke\n3.30–5pm Seminar III: Health Talk – Promoting Healthy Living and Responsible Health Management – Sir Dr. Aranye Okilo\n5–7pm Evangelistic Night\n7–8pm Dinner\n8–10pm Rest and lights out"
     },
     {
       "day": "Day 6 – Saturday 9 January",
-      "sessions": ""
+      "sessions": "General Conference\n5–7am Wake-up, personal devotion and cleanup\n7–8am Morning Charge\n9–10.30am Exposition II: Your Season of Divine Visitation Has Come (John 5:8) – Bro. Victor Odiba\n10.30am–12noon Bible Study 1 – Very Rev. Dinma Daniel Tamuno\n12noon–2pm Lunch\n2–3.30pm Seminar IV: Creating Wealth in God’s Way – Engr. Chris Amaechi\n3.30–5pm Seminar V: Health Talk – Your Eyes and How to Care for Them\n5–7pm Evangelistic Night\n7–8pm Dinner\n8–10pm Rest and lights out"
     },
     {
       "day": "Day 7 – Sunday 10 January",
-      "sessions": ""
+      "sessions": "8–9am Bible Study 2 – Very Rev. Joseph Chukwuma\n9am–12noon Sunday Service: Diocesan Anniversary Thanksgiving\nDeparture"
     }
   ],
-  "speakers": [],
+  "speakers": [
+    {
+      "name": "Bro. Victor Odiba",
+      "title": "Expositions I and II",
+      "photo": ""
+    },
+    {
+      "name": "Very Rev. & Mrs. Obioma Iroabueke",
+      "title": "Marriage Seminar",
+      "photo": ""
+    },
+    {
+      "name": "Sir Arc. Chukwuma Okereke",
+      "title": "Leadership Seminar",
+      "photo": ""
+    },
+    {
+      "name": "Sir Dr. Aranye Okilo",
+      "title": "Health Talk",
+      "photo": ""
+    },
+    {
+      "name": "Engr. Chris Amaechi",
+      "title": "Creating Wealth in God’s Way",
+      "photo": ""
+    },
+    {
+      "name": "Very Rev. Dinma Daniel Tamuno",
+      "title": "Bible Study 1",
+      "photo": ""
+    },
+    {
+      "name": "Very Rev. Joseph Chukwuma",
+      "title": "Bible Study 2",
+      "photo": ""
+    }
+  ],
   "prayer_points": [],
   "announcements": []
 }
