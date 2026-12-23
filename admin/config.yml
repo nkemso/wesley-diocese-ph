@@ -11,7 +11,7 @@ backend:
   name: github
   repo: nkemso/wesley-diocese-ph
   branch: main
-    auth_type: additions
+  auth_type: additions
   base_url: https://sveltia-cms-additions.nkemofoelue.workers.dev
 site_url: https://wesley-diocese.pages.dev
 media_folder: assets/uploads
