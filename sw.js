@@ -1,4 +1,4 @@
-const V='wd-1798000013';
+const V='wd-1798000014';
 const SHELL=["/", "/convention/", "/about/", "/circuits/", "/evangelism/", "/news/", "/ministries/", "/media/", "/prayer/", "/library/", "/wesley-centre/", "/give/", "/offline.html", "/manifest.webmanifest", "/assets/logo.jpg", "/assets/bishop.jpg", "/assets/site.js", "/assets/icon-192.png", "/content/books.json", "/content/circuits.json", "/content/convention.json", "/content/devotionals.json", "/content/events.json", "/content/media.json", "/content/news.json", "/content/reflections.json", "/content/site.json", "/content/verses.json"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
