@@ -76,7 +76,7 @@ footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem
 </div></div>
 
 <div class="tools"><div class="wrap">
-<div class="row"><input type="search" id="q" placeholder="Search by church, place or circuit" aria-label="Search directory"><select id="c" aria-label="Filter by circuit"><option value="">All circuits</option></select></div>
+<div class="row"><input type="search" id="q" placeholder="Search church, class meeting or neighbourhood" aria-label="Search directory"><select id="c" aria-label="Filter by circuit"><option value="">All circuits</option></select></div>
 <div class="chips" id="chips"><button class="on" data-t="">All</button><button data-t="church">Churches &amp; Chapels</button><button data-t="station">Preaching Stations</button><button data-t="fellowship">Fellowship Centres</button></div>
 </div></div>
 
@@ -99,18 +99,21 @@ var D=[
 {n:'Bonny Circuit',s:'The Very Rev Tallick Friday Allen',p:[['Methodist Church Nigeria, Bonny Island','church','Church'],['Methodist Church Nigeria, Lighthouse','church','Church'],['Methodist Preaching Station, Finima','station','Preaching Station'],['Methodist Fellowship Centre, Akinima','fellowship','Fellowship Centre']]},
 {n:'Kalabari Section',s:'The Very Rev Joseph Onyemachi Chukwuma',p:[['Methodist Church Nigeria, Abonema','church','Church'],['Methodist Preaching Station, Buguma','station','Preaching Station'],['Methodist Preaching Station, Degema','station','Preaching Station'],['Methodist Preaching Station, Obonoma','station','Preaching Station']]}
 ];
-var T='';var q=document.getElementById('q'),c=document.getElementById('c'),L=document.getElementById('list');
+var T='',K=[];var q=document.getElementById('q'),c=document.getElementById('c'),L=document.getElementById('list');
 D.forEach(function(x){var o=document.createElement('option');o.value=x.n;o.textContent=x.n;c.appendChild(o)});
 function esc(s){return s.replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+function mine(n){return K.filter(function(k){return k.congregation===n})}
+function line(k){return [k.name,k.neighbourhood,k.meeting_place,k.day,k.time].filter(Boolean).join(' · ')}
+fetch('/content/classes.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){K=d.classes||[];draw()}).catch(function(){});
 function draw(){
 var s=q.value.trim().toLowerCase(),cf=c.value,h='',tot=0;
 D.forEach(function(x){
 if(cf&&x.n!==cf)return;
-var m=x.p.filter(function(p){return(!T||p[1]===T)&&(!s||(p[0]+' '+x.n+' '+p[2]).toLowerCase().indexOf(s)>-1)});
+var m=x.p.filter(function(p){return(!T||p[1]===T)&&(!s||(p[0]+' '+x.n+' '+p[2]+' '+(p[3]||'')+' '+mine(p[0]).map(line).join(' ')).toLowerCase().indexOf(s)>-1)});
 if(!m.length)return;tot+=m.length;
 h+='<div class="circ"><div class="ch"><h2>'+esc(x.n)+'</h2><span class="sup">Presbyter: '+esc(x.s)+'</span></div>';
 m.forEach(function(p){var k=p[1]==='station'?' s':p[1]==='fellowship'?' f':'';
-h+='<details><summary><span>'+esc(p[0])+'</span><span class="b'+k+'">'+esc(p[2])+'</span></summary><div class="body"><div><b>Circuit</b>'+esc(x.n)+'</div><div><b>Address</b>'+esc(p[3]||'[to be supplied]')+'</div><div><b>Service schedule</b>'+esc(p[4]||'[to be supplied]')+'</div><div><b>Contact</b>'+esc(p[5]||'[to be supplied]')+'</div><div><b>Class meetings</b>'+esc(p[6]||'[to be supplied]')+'</div><div><b>Ministry activities</b>'+esc(p[7]||'[to be supplied]')+'</div><div class="ph">[Photographs: to be supplied]</div></div></details>'});
+var cl=mine(p[0]);h+='<details'+(s&&cl.some(function(k){return line(k).toLowerCase().indexOf(s)>-1})?' open':'')+'><summary><span>'+esc(p[0])+'</span><span class="b'+k+'">'+esc(p[2])+'</span></summary><div class="body"><div><b>Circuit</b>'+esc(x.n)+'</div><div><b>Address</b>'+esc(p[3]||'[to be supplied]')+'</div><div><b>Service schedule</b>'+esc(p[4]||'[to be supplied]')+'</div><div><b>Contact</b>'+esc(p[5]||'[to be supplied]')+'</div><div><b>Class meetings</b>'+(cl.length?cl.map(function(k){return esc(line(k))}).join('<br>'):'[to be supplied]')+'</div><div><b>Ministry activities</b>'+esc(p[7]||'[to be supplied]')+'</div><div class="ph">[Photographs: to be supplied]</div></div></details>'});
 h+='</div>'});
 L.innerHTML=h;
 document.getElementById('e').style.display=tot?'none':'block';

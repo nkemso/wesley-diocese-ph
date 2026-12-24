@@ -82,6 +82,20 @@ collections:
                   - { label: Contact, name: contact, widget: string, required: false }
                   - { label: Class meetings, name: class_meetings, widget: string, required: false }
                   - { label: Ministry activities, name: activities, widget: string, required: false }
+      - name: classes
+        label: Class Meetings
+        file: content/classes.json
+        fields:
+          - label: Class meetings
+            name: classes
+            widget: list
+            fields:
+              - { label: Class name, name: name, widget: string }
+              - { label: Church or station, name: congregation, widget: select, options: ["Wesley Cathedral Church", "Methodist Church Nigeria, Bundu", "Methodist Preaching Station, Amadi-Ama (Chapel of Nativity)", "Methodist Church Nigeria, Rumuolumeni", "Methodist Church Nigeria, Nkpor", "Methodist Preaching Station, Mgbudohia", "Methodist Preaching Station, Egbelu", "Methodist Fellowship Centre, Iwofe", "Methodist Church Nigeria, Bonny Island", "Methodist Church Nigeria, Lighthouse", "Methodist Preaching Station, Finima", "Methodist Fellowship Centre, Akinima", "Methodist Church Nigeria, Abonema", "Methodist Preaching Station, Buguma", "Methodist Preaching Station, Degema", "Methodist Preaching Station, Obonoma"] }
+              - { label: Neighbourhood, name: neighbourhood, widget: string }
+              - { label: Meeting place (public or with host's consent), name: meeting_place, widget: string, required: false }
+              - { label: Day, name: day, widget: string }
+              - { label: Time, name: time, widget: string }
       - name: media
         label: Media (sermons, audio, video, photos)
         file: content/media.json
