@@ -23,8 +23,8 @@
           "activities": ""
         },
         {
-          "name": "Methodist Chapel of Nativity, Amadi-Ama",
-          "type": "Chapel",
+          "name": "Methodist Preaching Station, Amadi-Ama (Chapel of Nativity)",
+          "type": "Preaching Station",
           "address": "",
           "schedule": "",
           "contact": "",
@@ -86,7 +86,7 @@
     },
     {
       "name": "Bonny Circuit",
-      "presbyter": "The Very Rev Friday Tallick Allen",
+      "presbyter": "The Very Rev Tallick Friday Allen",
       "congregations": [
         {
           "name": "Methodist Church Nigeria, Bonny Island",
@@ -128,7 +128,7 @@
     },
     {
       "name": "Kalabari Section",
-      "presbyter": "The Very Rev Joseph Chukwuma",
+      "presbyter": "The Very Rev Joseph Onyemachi Chukwuma",
       "congregations": [
         {
           "name": "Methodist Church Nigeria, Abonema",
@@ -158,7 +158,7 @@
           "activities": ""
         },
         {
-          "name": "Methodist Preaching Station, Obonona",
+          "name": "Methodist Preaching Station, Obonoma",
           "type": "Preaching Station",
           "address": "",
           "schedule": "",
