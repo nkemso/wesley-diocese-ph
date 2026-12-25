@@ -209,8 +209,9 @@ collections:
           - { label: Office hours, name: hours, widget: string, required: false }
           - { label: YouTube channel link, name: youtube, widget: string, required: false }
           - { label: Facebook page link, name: facebook, widget: string, required: false }
-          - { label: Other social links, name: other_social, widget: string, required: false }
-          - { label: Live stream link (YouTube), name: live_stream_url, widget: string, required: false }
+          - { label: Instagram link, name: instagram, widget: string, required: false }
+          - { label: TikTok link, name: tiktok, widget: string, required: false }
+          - { label: Live stream link (YouTube or Facebook), name: live_stream_url, widget: string, required: false }
           - { label: Bank name (verified), name: bank_name, widget: string, required: false }
           - { label: Account name (verified), name: account_name, widget: string, required: false }
           - { label: Account number (verified), name: account_number, widget: string, required: false }

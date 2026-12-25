@@ -23,7 +23,7 @@ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':
 load('/content/site.json').then(function(s){S=s||{};
 [].forEach.call(document.querySelectorAll('[data-k]'),function(e){fill(e,S[e.getAttribute('data-k')])});
 var g=$('gbtn');if(g&&safe(S.paystack_url)){var a=document.createElement('a');a.className='btn';a.href=safe(S.paystack_url);a.target='_blank';a.rel='noopener';a.textContent='Give online';g.parentNode.replaceChild(a,g);if($('gp'))$('gp').style.display='none'}
-var lv=$('live');if(lv&&S.live_stream_url){var id=yt(S.live_stream_url);if(id){lv.style.padding='0';lv.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'" title="Live stream" allow="encrypted-media; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;border-radius:14px"></iframe>'}else if(safe(S.live_stream_url)){lv.innerHTML='<div><b>Live stream</b><a class="btn" style="margin-top:10px" target="_blank" rel="noopener" href="'+esc(safe(S.live_stream_url))+'">Watch live</a></div>'}}
+var lv=$('live');if(lv&&S.live_stream_url){var id=yt(S.live_stream_url);if(id){lv.style.padding='0';lv.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'" title="Live stream" allow="encrypted-media; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;border-radius:14px"></iframe>'}else if(safe(S.live_stream_url)){lv.innerHTML='<div><b>Live stream</b><a class="btn" style="margin-top:10px" target="_blank" rel="noopener" href="'+esc(safe(S.live_stream_url))+'">'+(/facebook/.test(S.live_stream_url)?'Watch on Facebook':'Watch live')+'</a></div>'}}
 forms()});
 
 /* ---- circuits directory ---- */
