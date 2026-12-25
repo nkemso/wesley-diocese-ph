@@ -104,3 +104,21 @@ var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='Ma
 if(ios)chip('Install this app: tap Share, then Add to Home Screen',null);
 }
 })();
+
+// Live visitor figures, shown above the footer on every page
+(function(){
+var f=document.querySelector('footer');if(!f||!window.fetch)return;
+var s=document.createElement('section');s.hidden=true;s.setAttribute('aria-label','Website visitors');
+s.style.cssText='background:#12305c;color:#fff;padding:28px 16px;text-align:center';
+s.innerHTML='<h2 style="color:#fff;margin:0 0 12px;font-size:1.7rem">Our visitors</h2><div style="display:flex;justify-content:center;max-width:560px;margin:auto">'+[['today','Today'],['month','This month'],['total','All time']].map(function(x){return '<div style="flex:1"><strong data-v="'+x[0]+'" style="display:block;font-size:2.2rem;line-height:1.2;color:#8fe0d0"></strong>'+x[1]+'</div>'}).join('')+'</div>';
+f.parentNode.insertBefore(s,f);
+var k='wd-visit';
+function load(){
+var d=new Date(Date.now()+36e5).toISOString().slice(0,10),seen;
+try{seen=localStorage.getItem(k)===d}catch(e){}
+fetch('/api/visits',{method:seen?'GET':'POST'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){
+try{localStorage.setItem(k,d)}catch(e){}
+['today','month','total'].forEach(function(n){s.querySelector('[data-v="'+n+'"]').textContent=Number(v[n]).toLocaleString('en-GB')});
+s.hidden=false}).catch(function(){})}
+load();setInterval(function(){if(!document.hidden)load()},60000);
+})();
