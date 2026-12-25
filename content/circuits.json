@@ -5,11 +5,11 @@
       "presbyter": "The Very Rev Joel Okorie PhD",
       "congregations": [
         {
-          "name": "Wesley Cathedral Church",
+          "name": "Wesley Methodist Church",
           "type": "Cathedral",
           "address": "No 1 Harbour Road, Port Harcourt",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday: 1st Service 8–9am; Sunday School 9–10am; 2nd Service 10am–12noon. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 802 467 3191",
           "class_meetings": "",
           "activities": ""
         },
@@ -17,17 +17,17 @@
           "name": "Methodist Church Nigeria, Bundu",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 806 786 6696",
           "class_meetings": "",
           "activities": ""
         },
         {
           "name": "Methodist Preaching Station, Amadi-Ama (Chapel of Nativity)",
           "type": "Preaching Station",
-          "address": "",
-          "schedule": "",
-          "contact": "",
+          "address": "No 10 Circular Road, Amadi-Ama",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 913 226 7375",
           "class_meetings": "",
           "activities": ""
         }
@@ -41,8 +41,8 @@
           "name": "Methodist Church Nigeria, Rumuolumeni",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 703 805 9106",
           "class_meetings": "",
           "activities": ""
         },
@@ -50,8 +50,8 @@
           "name": "Methodist Church Nigeria, Nkpor",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 802 291 0576",
           "class_meetings": "",
           "activities": ""
         },
@@ -59,8 +59,8 @@
           "name": "Methodist Preaching Station, Mgbudohia",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 704 022 4481",
           "class_meetings": "",
           "activities": ""
         },
@@ -68,8 +68,8 @@
           "name": "Methodist Preaching Station, Egbelu",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 806 405 6768",
           "class_meetings": "",
           "activities": ""
         },
@@ -77,8 +77,8 @@
           "name": "Methodist Fellowship Centre, Iwofe",
           "type": "Fellowship Centre",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 803 483 5275",
           "class_meetings": "",
           "activities": ""
         }
@@ -92,8 +92,8 @@
           "name": "Methodist Church Nigeria, Bonny Island",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 903 260 5020",
           "class_meetings": "",
           "activities": ""
         },
@@ -101,8 +101,8 @@
           "name": "Methodist Church Nigeria, Lighthouse",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 809 876 4677",
           "class_meetings": "",
           "activities": ""
         },
@@ -110,8 +110,8 @@
           "name": "Methodist Preaching Station, Finima",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 813 918 5689",
           "class_meetings": "",
           "activities": ""
         },
@@ -119,7 +119,7 @@
           "name": "Methodist Fellowship Centre, Akinima",
           "type": "Fellowship Centre",
           "address": "",
-          "schedule": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
           "contact": "",
           "class_meetings": "",
           "activities": ""
@@ -134,8 +134,8 @@
           "name": "Methodist Church Nigeria, Abonema",
           "type": "Church",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 703 554 0268",
           "class_meetings": "",
           "activities": ""
         },
@@ -143,8 +143,8 @@
           "name": "Methodist Preaching Station, Buguma",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 806 665 7771",
           "class_meetings": "",
           "activities": ""
         },
@@ -152,8 +152,8 @@
           "name": "Methodist Preaching Station, Degema",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 905 116 1212",
           "class_meetings": "",
           "activities": ""
         },
@@ -161,8 +161,8 @@
           "name": "Methodist Preaching Station, Obonoma",
           "type": "Preaching Station",
           "address": "",
-          "schedule": "",
-          "contact": "",
+          "schedule": "Sunday 9.00am. Monday 5pm Bible Study. Wednesday 5pm Midweek Service.",
+          "contact": "+234 703 380 4352",
           "class_meetings": "",
           "activities": ""
         }

@@ -98,9 +98,18 @@ footer{background:var(--navy);color:#c3d2e4;padding:32px 0 24px;font-size:.88rem
 var M=['All','Sermons and preaching','Audio messages','Video messages','Worship and music','Special church programmes','Photographs','Video testimonies','Methodist hymns and heritage'];
 var el=document.getElementById('mc');
 M.forEach(function(a,i){var b=document.createElement('button');b.textContent=a;if(!i)b.className='on';b.onclick=function(){[].forEach.call(el.children,function(x){x.classList.remove('on')});b.classList.add('on');draw(i?a:'')};el.appendChild(b)});
-function draw(f){var c=M.slice(1).filter(function(x){return !f||x===f});
-document.getElementById('mg').innerHTML=c.map(function(x){return '<div class="card"><div class="ph" style="aspect-ratio:16/9;margin-bottom:14px">[Media will appear here]</div><h3 style="font-size:1.2rem">'+x+'</h3></div>'}).join('');
-document.getElementById('me').style.display='none'}
+var I=[];
+function h(s){return String(s||'').replace(/[&<>"]/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+function player(x){var u=x.file||x.url||'';if(!/^(https?:\/\/|\/)/.test(u))return'';var y=u.match(/(?:youtu\.be\/|v=|shorts\/|live\/)([\w-]{11})/);
+if(x.kind==='YouTube video'&&y)return'<iframe src="https://www.youtube-nocookie.com/embed/'+y[1]+'" title="'+h(x.title)+'" allowfullscreen loading="lazy" style="width:100%;aspect-ratio:16/9;border:0"></iframe>';
+if(x.kind==='Audio file')return'<audio controls preload="none" src="'+h(u)+'" style="width:100%"></audio>';
+if(x.kind==='Video file')return'<video controls playsinline preload="metadata" src="'+h(u)+'" style="width:100%"></video>';
+if(x.kind==='Photo')return'<img src="'+h(u)+'" alt="'+h(x.title)+'" style="width:100%">';
+return'<p><a href="'+h(u)+'">Open</a></p>'}
+function draw(f){var c=I.filter(function(x){return !f||x.category===f});
+document.getElementById('mg').innerHTML=c.map(function(x){return'<div class="card">'+player(x)+'<h3 style="font-size:1.2rem">'+h(x.title)+'</h3><p>'+h([x.date,x.description].filter(Boolean).join(' · '))+'</p></div>'}).join('');
+document.getElementById('me').style.display=c.length?'none':''}
+fetch('/content/media.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){I=d.items||[];var o=el.querySelector('.on');draw(o&&o!==el.firstChild?o.textContent:'')}).catch(function(){});
 draw('');
 document.getElementById('eb').textContent='Media Centre';document.getElementById('h1').textContent='Hear, watch and be encouraged';document.getElementById('hp').textContent='Sermons, messages, worship, live services and Methodist heritage from the Diocese of Wesley.';
 </script>
