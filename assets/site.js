@@ -122,3 +122,13 @@ try{localStorage.setItem(k,d)}catch(e){}
 s.hidden=false}).catch(function(){})}
 load();setInterval(function(){if(!document.hidden)load()},60000);
 })();
+
+// Facebook link in the footer of every page (edit the address in content/site.json)
+(function(){
+var f=document.querySelector('footer .wrap');if(!f||!window.fetch)return;
+fetch('/content/site.json').then(function(r){return r.json()}).then(function(c){
+if(!/^https:\/\//.test(c.facebook||''))return;
+var a=document.createElement('a');a.href=c.facebook;a.target='_blank';a.rel='noopener';a.textContent='Follow us on Facebook';
+a.style.cssText='display:inline-block;margin-top:14px;padding:10px 18px;border:1px solid currentColor;border-radius:4px;text-decoration:none';
+f.appendChild(a)}).catch(function(){});
+})();
