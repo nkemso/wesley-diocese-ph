@@ -127,22 +127,13 @@ collections:
               - { label: Title, name: title, widget: string }
               - { label: Scripture reading (reference only, for example John 5:8), name: scripture, widget: string, required: false }
               - { label: Message, name: message, widget: text }
+              - { label: Occasion, name: occasion, widget: string, required: false }
+              - { label: Bible text, name: text, widget: text, required: false }
+              - { label: Hymn, name: hymn, widget: text, required: false }
+              - { label: Memory verse, name: memory_verse, widget: text, required: false }
+              - { label: Closing prayer, name: prayer, widget: text, required: false }
+              - { label: Bible reading plan, name: reading, widget: text, required: false }
               - { label: Prayer points, name: prayer_points, widget: list, required: false, field: { label: Point, name: point, widget: string } }
-      - name: reflections
-        label: Daily Reflection (Methodist)
-        file: content/reflections.json
-        fields:
-          - label: Reflections
-            name: items
-            widget: list
-            label_singular: Reflection
-            summary: "{{fields.date}} {{fields.title}}"
-            fields:
-              - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
-              - { label: Title, name: title, widget: string }
-              - { label: Scripture reference, name: scripture, widget: string, required: false }
-              - { label: Reflection text (blank line between paragraphs), name: body, widget: text }
-              - { label: Source or author (please credit), name: source, widget: string, required: false }
       - name: verses
         label: Verse of the Day (optional overrides)
         file: content/verses.json

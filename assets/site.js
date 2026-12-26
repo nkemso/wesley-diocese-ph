@@ -51,15 +51,11 @@ draw('')})}
 
 /* ---- prayer and devotional centre ---- */
 if(P==='prayer'){
-load('/content/reflections.json').then(function(j){var t=localDate(),l=((j&&j.items)||[]).filter(function(i){return String(i.date)<=t}).sort(function(a,b){return a.date<b.date?1:-1}),r=l[0];if(!r)return;
-$('rt').textContent=r.title||'';$('rs').textContent=r.scripture||'';
-$('rb').innerHTML=String(r.body||'').split(/\n\s*\n/).map(function(p){return '<p style="margin:0 0 10px">'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('');
-$('rsrc').textContent=r.source?'Source: '+r.source:''});
 load('/content/devotionals.json').then(function(j){var t=localDate();
-var l=((j&&j.items)||[]).filter(function(i){return String(i.date)<=t}).sort(function(a,b){return a.date<b.date?1:-1});var d=l[0];if(!d)return;
-if($('dev'))$('dev').innerHTML='<b style="color:var(--tx)">'+esc(d.title)+'</b><br>'+String(d.message||'').split(/\n\s*\n/).map(function(p){return esc(p)}).join('<br><br>');
-if($('sr'))$('sr').textContent=d.scripture||'';
-if($('pp')&&d.prayer_points&&d.prayer_points.length)$('pp').innerHTML='<ol style="margin:0;padding-left:18px">'+d.prayer_points.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ol>'})}
+var d=((j&&j.items)||[]).filter(function(i){return String(i.date)<=t}).sort(function(a,b){return a.date<b.date?1:-1})[0];if(!d||!$('dev'))return;
+function sec(n,v){if(!v)return '';return (n?'<h4 style="margin:20px 0 6px;color:var(--em)">'+n+'</h4>':'')+String(v).split(/\n\s*\n/).map(function(p){return '<p style="margin:0 0 10px">'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('')}
+var when=new Date(d.date+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('dev').innerHTML='<p style="margin:0">'+esc(when)+(d.occasion?', '+esc(d.occasion):'')+'</p><h3 style="margin:6px 0">'+esc(d.title)+'</h3>'+sec('Text: '+esc(d.scripture||''),d.text||' ')+sec('The message',d.message)+sec('Hymn',d.hymn)+sec('Memory verse',d.memory_verse)+sec('Prayer',d.prayer)+sec('Prayer points',(d.prayer_points||[]).join('\n'))+sec('Read',d.reading)})}
 
 /* ---- convention ---- */
 if(P==='convention')load('/content/convention.json').then(function(c){if(!c)return;
