@@ -63,8 +63,8 @@ if(c.venue)$('cv').textContent=c.venue;if(c.times_note)$('ct').textContent=c.tim
 if(c.invitation){$('ci').textContent=c.invitation;$('ci').style.whiteSpace='pre-line'}
 var days=document.querySelectorAll('.day p');(c.programme||[]).forEach(function(d,i){if(days[i]&&d.sessions){days[i].textContent=d.sessions;days[i].style.whiteSpace='pre-line'}});
 if((c.speakers||[]).length)$('cs').innerHTML=c.speakers.map(function(s){return '<div class="card">'+(safe(s.photo)?'<img src="'+esc(safe(s.photo))+'" alt="'+esc(s.name)+'" style="width:100%;aspect-ratio:1;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:14px">':'')+'<h3>'+esc(s.name)+'</h3><p>'+esc(s.title||'')+'</p></div>'}).join('');
-if((c.prayer_points||[]).length)$('cp').innerHTML=c.prayer_points.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
-if((c.announcements||[]).length)$('ann').innerHTML='<h3>Convention announcements</h3>'+c.announcements.map(function(a){return '<p style="margin-bottom:10px"><b>'+esc(a.date||'')+'</b> '+esc(a.text)+'</p>'}).join('');
+if((c.prayer_points||[]).length)$('cp').innerHTML=c.prayer_points.map(function(p){return '<li style="white-space:pre-line;margin-bottom:18px">'+esc(p)+'</li>'}).join('');
+if((c.announcements||[]).length)$('ann').innerHTML='<h3>Convention announcements</h3>'+c.announcements.map(function(a){return '<p style="margin-bottom:10px;white-space:pre-line"><b>'+esc(a.date||'')+'</b>\n\n'+esc(a.text)+'</p>'}).join('');
 if(c.fee_note&&$('cfee'))$('cfee').textContent=c.fee_note});
 })();
 
