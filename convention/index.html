@@ -203,16 +203,11 @@ Departure</p></div>
 <div class="eyebrow">Registration &amp; Participation</div>
 <h2>Register to attend</h2>
 <p class="lead" style="margin-bottom:24px">Let us know you are coming so the Convention team can plan for you.</p>
-<form id="rf">
-<label>Full name<input required autocomplete="name"></label>
-<label>Email<input type="email" required autocomplete="email"></label>
-<label>Phone<input type="tel" autocomplete="tel"></label>
-<label>Circuit or church<input placeholder="e.g. your circuit or local church"></label>
-<label>Attending as<select><option>Member</option><option>Minister</option><option>Lay leader</option><option>Visitor</option></select></label>
-<button class="btn p" type="submit">Submit registration</button>
-<p class="note">Your details will be used only for Convention planning and communication, and will not be shared outside the Diocese. [Official privacy statement to be supplied]</p>
-<p class="note" id="rm" style="color:var(--em);font-weight:600"></p>
-</form>
+<div style="max-width:640px">
+<p><a class="btn p" href="https://docs.google.com/forms/d/e/1FAIpQLScWfySXVJVapwl2XSaWN83q9drA6nqmPj822ndozG1IKQbUuA/viewform" target="_blank" rel="noopener">Register now</a></p>
+<p class="note">The form opens in Google Forms. Your details will be used only for Convention planning and communication.</p>
+<iframe title="Convention registration form" src="https://docs.google.com/forms/d/e/1FAIpQLScWfySXVJVapwl2XSaWN83q9drA6nqmPj822ndozG1IKQbUuA/viewform?embedded=true" loading="lazy" style="width:100%;height:900px;border:0;border-radius:12px;background:#fff">Loading…</iframe>
+</div>
 <p id="contact-person"><b>Convention enquiries:</b> Very Rev Nkem Ofoelue, Diocesan Minister of Evangelism and Discipleship. <a href="tel:+2348023241451">08023241451</a> · <a href="mailto:nkemofoelue@gmail.com">nkemofoelue@gmail.com</a></p>
 <p class="note" id="cfee" style="margin-top:18px">Registration fees, accommodation and participation guidance: [to be confirmed by the Convention committee].</p>
 </div></section>
@@ -244,7 +239,6 @@ var t=new Date('2027-01-04T00:00:00+01:00').getTime();
 function u(){var s=Math.max(0,t-Date.now()),d=Math.floor(s/864e5),h=Math.floor(s%864e5/36e5),m=Math.floor(s%36e5/6e4);
 document.getElementById('d').textContent=d;document.getElementById('h').textContent=h;document.getElementById('m').textContent=m}
 u();setInterval(u,30000);
-document.getElementById('rf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('rm').textContent='Thank you. Online registration will go live once the Convention registration system is connected.'});
 })();
 </script>
 <script src="/assets/site.js" defer></script>
