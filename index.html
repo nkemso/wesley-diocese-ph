@@ -91,6 +91,9 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{tex
 .note{font-size:.8rem;color:var(--mu);margin-top:14px}
 @media (prefers-reduced-motion:no-preference){.rise{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
 @media (max-width:520px){.brand img{height:34px!important}.brand{gap:8px!important;font-size:1rem}.brand small{font-size:.55rem}}
+.lead3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.lead3 .card{text-align:center}
+.bishop img{position:sticky;top:100px}@media(max-width:760px){.bishop img{position:static}}
+@media(min-width:1181px){header .bar{flex-wrap:wrap;height:auto;min-height:76px;padding-top:8px;padding-bottom:8px;row-gap:6px}.brand{flex-shrink:0}}
 </style>
 <link rel="icon" href="/assets/logo.jpg">
 <link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0b1d3a"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wesley Diocese"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -132,7 +135,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{tex
 <script>(function(){var d=Math.ceil((new Date('2027-01-04T00:00:00+01:00')-Date.now())/864e5),e=document.getElementById('cd');if(d>0)e.textContent='Convention begins in '+d+(d===1?' day':' days');else if(Date.now()<new Date('2027-01-11T00:00:00+01:00'))e.textContent='The Convention is on now'})()</script>
 
 <section id="bishop"><div class="wrap bishop">
-<img src="/assets/bishop.jpg" alt="Rt. Rev. Stephen Moses Ogolo, Diocesan Bishop" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;display:block">
+<img src="/assets/bishop-portrait.jpg" alt="Rt. Rev. Stephen Moses Ogolo, Diocesan Bishop" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;display:block">
 <div>
 <div class="eyebrow">The Bishop’s Welcome</div>
 <h2>Rt. Rev. Stephen Moses Ogolo</h2>
@@ -218,10 +221,10 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{tex
 <div class="eyebrow">Diocesan Administration</div>
 <h2>Leadership and structure</h2>
 <p class="lead">Offices will be listed only when confirmed: Diocesan Bishop, Diocesan Lay President, Diocesan Synod Secretary, Diocesan Minister of Evangelism and Discipleship, diocesan officials, departmental heads and Circuit Presbyters.</p>
-<div class="grid g4" style="margin-top:28px">
-<div class="card"><img src="/assets/people/lay-president-nathaniel-2.jpg" alt="Dr Godswill I. Nathaniel" style="width:96px;border-radius:8px"><p><b>Dr Godswill I. Nathaniel</b><br>Diocesan Lay President</p></div>
-<div class="card"><img src="/assets/people/synod-secretary-allison-2.jpg" alt="The Very Rev Ikosi Nteiro Allison" style="width:96px;border-radius:8px"><p><b>The Very Rev Ikosi Nteiro Allison</b><br>Diocesan Synod Secretary</p></div>
-<div class="card"><img src="/assets/people/the-very-rev-nkem-ofoelue.jpg" alt="The Very Rev Nkem Ofoelue KCW" style="width:96px;border-radius:8px"><p><b>The Very Rev Nkem Ofoelue KCW</b><br>Diocesan Minister of Evangelism and Discipleship</p></div>
+<div class="grid lead3" style="margin-top:28px">
+<div class="card"><img src="/assets/people/lay-president-nathaniel-2.jpg" alt="Dr Godswill I. Nathaniel" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;display:block"><p><b>Dr Godswill I. Nathaniel</b><br>Diocesan Lay President</p></div>
+<div class="card"><img src="/assets/people/synod-secretary-allison-2.jpg" alt="The Very Rev Ikosi Nteiro Allison" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;display:block"><p><b>The Very Rev Ikosi Nteiro Allison</b><br>Diocesan Synod Secretary</p></div>
+<div class="card"><img src="/assets/people/the-very-rev-nkem-ofoelue.jpg" alt="The Very Rev Nkem Ofoelue KCW" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;display:block"><p><b>The Very Rev Nkem Ofoelue KCW</b><br>Diocesan Minister of Evangelism and Discipleship</p></div>
 </div></div></section>
 
 <section id="news" class="alt"><div class="wrap">
