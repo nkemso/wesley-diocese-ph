@@ -84,7 +84,7 @@ var T=[['/','Home',ic('<path d="M3 11l9-8 9 8M5 10v10h14V10"/>')],['/news/','New
 var n=document.createElement('nav');n.id='wdnav';n.setAttribute('aria-label','App navigation');
 n.innerHTML=T.map(function(t){var p=t[0].split('#')[0],on=p===path&&((t[0].indexOf('#events')>-1)===(h==='#events'));return '<a href="'+t[0]+'"'+(on?' class="on"':'')+'>'+t[2]+t[1]+'</a>'}).join('')+'<button type="button" id="wdmb">'+ic('<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>')+'More</button>';
 document.body.appendChild(n);
-var L=[['About Us','/about/'],['The Bishop','/about/#bishop'],['Administration','/ministries/#administration'],['Circuits & Churches','/circuits/'],['Ministries','/ministries/'],['Evangelism & Discipleship','/evangelism/'],['Prayer & Devotion','/prayer/'],['Media Centre','/media/'],['Library Centre','/library/'],['The Wesley Centre','/wesley-centre/'],['2027 Convention','/convention/'],['Contact Us','/give/#contact']];
+var L=[['About Us','/about/'],['The Bishop','/about/#bishop'],['Administration','/ministries/#administration'],['Circuits & Churches','/circuits/'],['Ministries','/ministries/'],['Evangelism & Discipleship','/evangelism/'],['Prayer & Reflection','/prayer/'],['Media Centre','/media/'],['Library Centre','/library/'],['The Wesley Centre','/wesley-centre/'],['2027 Convention','/convention/'],['Contact Us','/give/#contact']];
 var m=document.createElement('div');m.id='wdmore';m.innerHTML='<div>'+L.map(function(l){return '<a href="'+l[1]+'">'+l[0].replace('&','&amp;')+'</a>'}).join('')+'</div>';
 document.body.appendChild(m);
 document.getElementById('wdmb').onclick=function(){m.classList.add('open')};
@@ -106,8 +106,8 @@ if(ios)chip('Install this app: tap Share, then Add to Home Screen',null);
 (function(){
 var f=document.querySelector('footer');if(!f||!window.fetch)return;
 var s=document.createElement('section');s.hidden=true;s.setAttribute('aria-label','Website visitors');
-s.style.cssText='background:#12305c;color:#fff;padding:28px 16px;text-align:center';
-s.innerHTML='<h2 style="color:#fff;margin:0 0 12px;font-size:1.7rem">Our visitors</h2><div style="display:flex;justify-content:center;max-width:560px;margin:auto">'+[['today','Today'],['month','This month'],['total','All time']].map(function(x){return '<div style="flex:1"><strong data-v="'+x[0]+'" style="display:block;font-size:2.2rem;line-height:1.2;color:#8fe0d0"></strong>'+x[1]+'</div>'}).join('')+'</div>';
+s.style.cssText='background:#12305c;color:#cdd9e8;padding:8px 16px;text-align:center;font-size:.8rem';
+s.innerHTML='<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:2px 16px"><span>Our visitors</span>'+[['today','Today'],['month','This month'],['total','All time']].map(function(x){return '<span>'+x[1]+': <strong data-v="'+x[0]+'" style="color:#8fe0d0;font-weight:600"></strong></span>'}).join('')+'</div>';
 f.parentNode.insertBefore(s,f);
 var k='wd-visit';
 function load(){

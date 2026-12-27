@@ -127,13 +127,13 @@ collections:
               - { label: Date, name: date, widget: string, hint: "Format YYYY-MM-DD, for example 2027-01-04", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
               - { label: Description, name: description, widget: text, required: false }
       - name: devotionals
-        label: Daily Devotionals
+        label: Daily Reflections
         file: content/devotionals.json
         fields:
-          - label: Devotionals
+          - label: Reflections
             name: items
             widget: list
-            label_singular: Devotional
+            label_singular: Reflection
             summary: "{{fields.date}} {{fields.title}}"
             fields:
               - { label: Date to show, name: date, widget: string, hint: "Format YYYY-MM-DD", pattern: ["^\\d{4}-\\d{2}-\\d{2}$", "Use the format YYYY-MM-DD"] }
