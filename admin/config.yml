@@ -212,6 +212,8 @@ collections:
           - { label: Email, name: email, widget: string, required: false }
           - { label: Office hours, name: hours, widget: string, required: false }
           - { label: YouTube channel link, name: youtube, widget: string, required: false }
+          - { label: WhatsApp channel, name: whatsapp, widget: string, required: false }
+          - { label: Telegram channel, name: telegram, widget: string, required: false }
           - { label: Facebook page link, name: facebook, widget: string, required: false }
           - { label: Instagram link, name: instagram, widget: string, required: false }
           - { label: TikTok link, name: tiktok, widget: string, required: false }

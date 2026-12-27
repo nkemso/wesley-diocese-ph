@@ -10,4 +10,4 @@ ul{list-style:none;padding:0}li{background:#eef3fb;border-left:5px solid #2b5aa8
 .mc{display:block;text-decoration:none;color:inherit;background:#eef3fb;border-left:7px solid #2b5aa8;border-radius:12px;padding:16px 18px;margin:16px 0}
 .mc:nth-child(3n+1){background:#fdecef;border-color:#a4243b}.mc:nth-child(3n+2){background:#e3f4ef;border-color:#0f6b55}
 .mc b{display:block;font:700 1.5rem/1.25 "Cormorant Garamond",Georgia,serif}
-@media(prefers-color-scheme:dark){body{background:#08111f;color:#e8eef5}main{background:#101e34}h2{color:#6fd8c0}.meta,li,.mc,.mc:nth-child(n){background:#18294a}}
+@media screen{body{background:#08111f;color:#e8eef5}main{background:#101e34}h2{color:#6fd8c0}.meta,li,.mc,.mc:nth-child(n){background:#18294a}}
