@@ -121,7 +121,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}footer a{tex
 <p style="margin:8px 0 0"><a style="color:#fff;font-weight:600" href="/messages/">Christmas messages</a><br><a style="color:#fff;font-weight:600" href="/christmas/">The Prelate’s Christmas message</a></p>
 <script>if(Date.now()>Date.parse('2027-01-11T00:00:00+01:00'))document.getElementById('xmas').remove()</script></div>
 <main id="top">
-<div style="padding:0 16px"><p id="campaign" style="max-width:720px;margin:16px auto;padding:14px 18px;border-radius:12px;background:#0f6b55;color:#fff;text-align:center"><b>🔥 7 Days to Divine Visitation</b><br>28 December to 3 January. <a style="color:#fff;font-weight:600" href="/prayer/#campaign">Read the announcement</a></p></div>
+<div style="padding:0 16px"><p id="campaign" style="max-width:720px;margin:16px auto;padding:14px 18px;border-radius:12px;background:#0f6b55;color:#fff;text-align:center"><b>🔥 7 Days to Divine Visitation</b><br>28 December to 3 January. <a style="color:#fff;font-weight:600" href="/prayer/#campaign">Today’s prayer</a></p></div>
 <script>if(Date.now()>=Date.parse('2027-01-04T00:00:00+01:00'))document.getElementById('campaign').remove()</script>
 <div class="hero"><div class="wrap rise">
 <div class="eyebrow">Port Harcourt · Rivers State · Nigeria</div>
@@ -301,7 +301,7 @@ try{fetch('/content/verses.json',{cache:'no-cache'}).then(function(r){return r.o
 <script>(function(){
 var t0=Date.now()>=Date.parse('2027-01-04T00:00:00+01:00');var t=document.querySelector('#today .wrap')||document.getElementById('today');
 Array.prototype.forEach.call(t.children,function(c){c.style.display='none'});
-t.insertAdjacentHTML('beforeend','<div class="tc"><div><h3>Prayer campaign</h3><p>7 Days to Divine Visitation</p><a href="/prayer/#campaign">Read the announcement</a></div><div><h3>Daily Reflection</h3><a href="/prayer/#dev">Read today’s reflection</a><a href="/prayer/#bishop-prayers">The Bishop’s Prayer Messages</a></div><div><h3>Convention</h3><p>4 to 10 January 2027</p><a href="/convention/">Programme and registration</a></div></div>');
+t.insertAdjacentHTML('beforeend','<div class="tc"><div><h3>Prayer campaign</h3><p>7 Days to Divine Visitation</p><a href="/prayer/#campaign">Today’s prayer</a></div><div><h3>Daily Reflection</h3><a href="/prayer/#dev">Read today’s reflection</a><a href="/prayer/#bishop-prayers">The Bishop’s Prayer Messages</a></div><div><h3>Convention</h3><p>4 to 10 January 2027</p><a href="/convention/">Programme and registration</a></div></div>');
 if(t0)t.querySelector('.tc > div').remove();
 ['about','evangelism','ministries','events','news','media'].forEach(function(id){
 var s=document.getElementById(id);if(!s)return;var w=s.querySelector('.wrap')||s,h=w.querySelector('h2');if(!h)return;
