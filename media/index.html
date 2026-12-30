@@ -114,7 +114,11 @@ return'<p><a href="'+h(u)+'">Open</a></p>'}
 function draw(f){var c=I.filter(function(x){return !f||x.category===f});
 document.getElementById('mg').innerHTML=c.map(function(x){return'<div class="card">'+player(x)+'<h3 style="font-size:1.2rem">'+h(x.title)+'</h3><p>'+h([x.date,x.description].filter(Boolean).join(' · '))+'</p></div>'}).join('');
 document.getElementById('me').style.display=c.length?'none':''}
-fetch('/content/media.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){I=d.items||[];var o=el.querySelector('.on');draw(o&&o!==el.firstChild?o.textContent:'')}).catch(function(){});
+function show(q){document.getElementById('live').innerHTML='<div style="width:100%"><iframe src="https://www.youtube-nocookie.com/embed/'+q+'autoplay=1&mute=1&playsinline=1&rel=0" title="Latest video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0"></iframe><p>Latest video. Tap the speaker on it for sound.</p></div>'}
+function latest(){var v=I.filter(function(x){return x.kind==='YouTube video'&&/(?:youtu\.be\/|v=|shorts\/|live\/)[\w-]{11}/.test(x.url||x.file||'')}).sort(function(a,b){return String(b.date).localeCompare(String(a.date))})[0];
+if(v)return show((v.url||v.file).match(/(?:youtu\.be\/|v=|shorts\/|live\/)([\w-]{11})/)[1]+'?');
+fetch('/api/latest-video').then(function(r){return r.json()}).then(function(d){if(d.id)show(d.id+'?');else if(d.list)show('videoseries?list='+d.list+'&')}).catch(function(){})}
+fetch('/content/media.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){I=d.items||[];var o=el.querySelector('.on');draw(o&&o!==el.firstChild?o.textContent:'');latest()}).catch(latest);
 draw('');
 document.getElementById('eb').textContent='Media Centre';document.getElementById('h1').textContent='Hear, watch and be encouraged';document.getElementById('hp').textContent='Sermons, messages, worship, live services and Methodist heritage from the Diocese of Wesley.';
 </script>
