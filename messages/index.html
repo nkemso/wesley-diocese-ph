@@ -9,5 +9,5 @@ h1.textContent=m?m.title:'Messages';
 l.innerHTML=m?'<p class="meta">'+e(m.speaker)+'<br>'+e(m.date)+'</p>'+String(m.body||'').split(/\n\s*\n/).map(function(p){return'<p>'+e(p).replace(/\n/g,'<br>')+'</p>'}).join(''):
 I.map(function(x,i){return{x:x,i:i}}).sort(function(a,b){return String(b.x.date).localeCompare(String(a.x.date))}).map(function(o){var u=/^(\/|https:)/.test(o.x.link||'')?o.x.link:'#m'+o.i;return'<a class="mc" href="'+e(u)+'"><b>'+e(o.x.title)+'</b>'+e(o.x.speaker)+'<br>'+e(o.x.date)+'</a>'}).join('')}
 addEventListener('hashchange',show);
-fetch('/content/messages.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){I=d.items||[];show()}).catch(function(){});
+fetch('/content/messages.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){var w=function(){var t=new Date(Date.now()+36e5).toISOString().slice(0,10);I=(d.items||[]).filter(function(x){return String(x.date)<=t});show()};w();var ms=Date.parse('2027-01-01T00:00:00+01:00')-Date.now();if(ms>0)setTimeout(w,ms+500)}).catch(function(){});
 </script></main></body></html>
